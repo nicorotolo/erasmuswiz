@@ -4,24 +4,13 @@
   "note": "File di stato per la mappatura automatica delle mete Erasmus. Aggiornato da ogni run della GitHub Action. NON modificare manualmente salvo emergenze.",
   "universitaCorrente": "Sapienza Roma",
   "dipartimentoCorrente": "Informatica (Sapienza)",
-  "runCompletati": 366,
+  "runCompletati": 367,
   "config": {
     "maxTentativiLingua": 2,
     "sogliaAvanzamentoDipartimento": 0.85,
     "_nota": "Una meta lingua dopo maxTentativiLingua ricerche infruttuose va in linguaNonTrovabile. Un dipartimento avanza se pendingScadenze e pendingLingua sono vuoti, OPPURE se le restanti pendingLingua sono tutte in linguaNonTrovabile e completate/totale >= sogliaAvanzamentoDipartimento."
   },
   "prossimiBatch": [
-    {
-      "id": "informatica (sapienza)-batch-followup-3",
-      "priorita": 6,
-      "dipartimento": "Informatica (Sapienza)",
-      "descrizione": "Informatica (Sapienza) - follow-up pending",
-      "tipo": "scadenze+lingua",
-      "mete": [
-        "PL LODZ02",
-        "RO TIMISOA07"
-      ]
-    },
     {
       "id": "ingegneria informatica e gestionale - diag (sapienza)-batch-followup-1",
       "priorita": 6,
@@ -608,6 +597,16 @@
       "mete": [
         "BG VELIKO01"
       ]
+    },
+    {
+      "id": "informatica (sapienza)-batch-followup-2",
+      "priorita": 6,
+      "dipartimento": "Informatica (Sapienza)",
+      "descrizione": "Informatica (Sapienza) - follow-up pending",
+      "tipo": "scadenze+lingua",
+      "mete": [
+        "RO TIMISOA07"
+      ]
     }
   ],
   "statoDipartimenti": {
@@ -1142,27 +1141,24 @@
       "completate": 42,
       "pendingScadenze": [
         "BG VELIKO01",
-        "PL LODZ02",
         "RO TIMISOA07"
       ],
-      "pendingLingua": [
-        "PL LODZ02"
-      ],
+      "pendingLingua": [],
       "tentativiLingua": {
         "G  PATRA01": 2,
         "E  PALMA01": 2,
         "BG VARNA04": 2,
         "D  FREISIN01": 2,
         "PL RZESZOW02": 2,
-        "PL LODZ02": 1,
-        "RO TIMISOA07": 1
+        "PL LODZ02": 2
       },
       "linguaNonTrovabile": [
         "G  PATRA01",
         "E  PALMA01",
         "BG VARNA04",
         "D  FREISIN01",
-        "PL RZESZOW02"
+        "PL RZESZOW02",
+        "PL LODZ02"
       ],
       "ateneo": "Sapienza Roma"
     },
@@ -4007,6 +4003,12 @@
       "data": "2026-12-09",
       "mete": 8,
       "note": "Informatica (Sapienza) informatica (sapienza)-batch-followup-2: merge automatico via applica-batch.mjs (+13 blocchi propagati ad altri dipartimenti)."
+    },
+    {
+      "batch": 367,
+      "data": "2026-12-09",
+      "mete": 2,
+      "note": "Informatica (Sapienza) informatica (sapienza)-batch-followup-3: merge automatico via applica-batch.mjs."
     }
   ],
   "storicoBatch": [

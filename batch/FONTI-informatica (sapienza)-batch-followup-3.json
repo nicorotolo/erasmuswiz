@@ -1,0 +1,26 @@
+{
+  "PL LODZ02": {
+    "scadenzeOspitante": {
+      "url": "https://cwm.p.lodz.pl/en/exchange-students",
+      "citazione": "31 July – final date for submitting application documents ... winter semester ... 30 November ... summer semester.",
+      "verificataIl": "2026-12-09"
+    },
+    "linkCatalogo": {
+      "url": "https://cwm.p.lodz.pl/en/exchange-students",
+      "citazione": "Exchange students can select the courses from various study programmes from both study cycles (BSc and MSc).",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://cwm.p.lodz.pl/en/exchange-students",
+      "citazione": "Students can select courses of at least 20 ECTS points/semester. 40 ECTS points is the maximum.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "RO TIMISOA07": {
+    "linkCatalogo": {
+      "url": "https://tibiscus.ro/curricula-educationala/",
+      "citazione": "In this section you can see details about the content of the courses offered by the faculties.",
+      "verificataIl": "2026-12-09"
+    }
+  }
+}

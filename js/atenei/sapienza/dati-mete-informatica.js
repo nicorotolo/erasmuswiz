@@ -778,9 +778,14 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno/anno intero)", periodo: "entro 31 luglio" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "http://www.p.lodz.pl",
-    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68334."
+    linkCatalogo: "https://cwm.p.lodz.pl/en/exchange-students",
+    notaDisponibilita: "Gli studenti exchange possono comporre il piano scegliendo corsi da vari programmi BSc e MSc; minimo 20 e massimo 40 ECTS per semestre.",
+    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68334. || Lingua: CEFR non pubblicato ufficialmente. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-inf-krakow",
@@ -878,6 +883,7 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://tibiscus.ro/",
+    linkCatalogo: "https://tibiscus.ro/curricula-educationala/",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68352."
   },
   {
