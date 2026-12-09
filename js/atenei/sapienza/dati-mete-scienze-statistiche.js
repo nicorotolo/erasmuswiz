@@ -166,7 +166,7 @@ var METE = [
 
     notaDisponibilita: "Alcuni corsi potrebbero subire variazioni all'arrivo essendo opzionali; l'elenco definitivo dei corsi attivi viene fornito 1-2 settimane prima dell'inizio delle lezioni.",
 
-    notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68124."
+    notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68124. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-stat-sofia-2",
@@ -192,7 +192,7 @@ var METE = [
 
     notaDisponibilita: "Alcuni corsi potrebbero subire variazioni all'arrivo essendo opzionali; l'elenco definitivo dei corsi attivi viene fornito 1-2 settimane prima dell'inizio delle lezioni.",
 
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68121."
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68121. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-stat-sofia-3",
@@ -218,7 +218,7 @@ var METE = [
 
     notaDisponibilita: "Alcuni corsi potrebbero subire variazioni all'arrivo essendo opzionali; l'elenco definitivo dei corsi attivi viene fornito 1-2 settimane prima dell'inizio delle lezioni.",
 
-    notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68122."
+    notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68122. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-stat-sofia-4",
@@ -244,7 +244,7 @@ var METE = [
 
     notaDisponibilita: "Alcuni corsi potrebbero subire variazioni all'arrivo essendo opzionali; l'elenco definitivo dei corsi attivi viene fornito 1-2 settimane prima dell'inizio delle lezioni.",
 
-    notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68123."
+    notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68123. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-stat-limasso",
@@ -259,10 +259,18 @@ var METE = [
       { numero: 2, mesi: 6, livello: "L", note: "" },
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "per l'ammissione ai corsi in inglese" }
+      ], fonte: "https://erasmus.cut.ac.cy/about/data-sheet", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 31 maggio" },
+        { cosa: "Application (autunno)", periodo: "entro 15 luglio" },
+        { cosa: "Nomination (primavera)", periodo: "entro 31 ottobre" },
+        { cosa: "Application (primavera)", periodo: "entro 1 dicembre" }
+      ],
     linkSito: "https://www.cut.ac.cy/",
+    notaDisponibilita: "Lingua di insegnamento greco, con percorsi di studio in inglese pienamente supportati.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68133."
   },
   {
@@ -307,10 +315,19 @@ var METE = [
     posti: [
       { numero: 1, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Francese", livello: "B1", condizione: "per corsi in francese" },
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" }
+      ], fonte: "https://international.institut-agro-rennes-angers.fr/exchange-students", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 15 aprile" },
+        { cosa: "Application (autunno)", periodo: "entro 30 aprile" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 ottobre" },
+        { cosa: "Application (primavera)", periodo: "entro 31 ottobre" }
+      ],
     linkSito: "https://www.institut-agro-rennes-angers.fr/ecole/decouvrir-linstitut-agro-rennes-angers",
+    notaDisponibilita: "Sono disponibili liste di corsi in inglese per l'autunno e in francese per autunno e primavera.",
     notePratiche: "Posti dell'accordo: 1. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68272."
   },
   {
@@ -327,9 +344,16 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 1 giugno" },
+        { cosa: "Application (autunno)", periodo: "entro 15 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "entro 1 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 15 novembre" }
+      ],
     linkSito: "https://www.ensae.fr/",
-    notePratiche: "Posti dell'accordo: 1. Accordo ERA68235."
+    linkCatalogo: "https://www.ensae.fr/sites/default/files/actualites/INTERNATIONAL/ENSAE%20Paris%20Fact%20sheet%202026-2027.pdf",
+    notaDisponibilita: "I corsi del curriculum ENSAE sono disponibili agli studenti in scambio; la selezione deve essere coerente con il percorso accademico.",
+    notePratiche: "Posti dell'accordo: 1. Accordo ERA68235. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-stat-antony-2",
@@ -345,9 +369,16 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 1 giugno" },
+        { cosa: "Application (autunno)", periodo: "entro 15 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "entro 1 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 15 novembre" }
+      ],
     linkSito: "https://www.ensae.fr/",
-    notePratiche: "Posti dell'accordo: 1. Accordo ERA68233."
+    linkCatalogo: "https://www.ensae.fr/sites/default/files/actualites/INTERNATIONAL/ENSAE%20Paris%20Fact%20sheet%202026-2027.pdf",
+    notaDisponibilita: "I corsi del curriculum ENSAE sono disponibili agli studenti in scambio; la selezione deve essere coerente con il percorso accademico.",
+    notePratiche: "Posti dell'accordo: 1. Accordo ERA68233. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-stat-vaulxv",
@@ -361,7 +392,10 @@ var METE = [
     posti: [
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Francese", livello: "B1", condizione: "per corsi in francese" },
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese; C1 consigliato" }
+      ], fonte: "https://www.entpe.fr/sites/default/files/2023-02/ENTPE%20Erasmus%2B%20Information%20Sheet%202023_2024.pdf", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Nomination deadline Autumn Semester", periodo: "April the 1st" },
@@ -370,6 +404,7 @@ var METE = [
         { cosa: "Application deadline Spring Semester", periodo: "November the 30th" }
       ],
     linkSito: "http://www.entpe.fr",
+    notaDisponibilita: "La maggior parte dei corsi è in francese; due percorsi in inglese sono riservati a studenti Master e offerti in autunno.",
     notePratiche: "Posti dell'accordo: 2. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68280."
   },
   {
@@ -426,6 +461,7 @@ var METE = [
     linkSito: "https://www.ensai.fr/",
     notaDisponibilita: "A causa di sovrapposizioni d'orario, è generalmente impossibile combinare corsi di programmi o anni diversi; la selezione è limitata alle classi dello specifico track assegnato.",
 
+    linkCatalogo: "https://ensai.fr/en/exchange-students/",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA68274."
   },
   {
@@ -492,7 +528,9 @@ var METE = [
       { numero: 3, mesi: 6, livello: "L", note: "" },
       { numero: 3, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Tedesco", livello: "B2", condizione: "per seguire corsi in tedesco" }
+      ], fonte: "https://physik.tu-dortmund.de/en/international/international-students/exchange-students-with-erasmus/before-the-exchange/", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Wintersemester (Oktober bis Februar)", periodo: "15. Mai" },
@@ -500,6 +538,7 @@ var METE = [
       ],
     linkSito: "http://www.tu-dortmund.de",
     linkCatalogo: "https://international.tu-dortmund.de/incomings/austauschstudierende/erasmus/kurse/kurskatalog/",
+    notaDisponibilita: "Sono disponibili corsi Master in inglese; i corsi con titolo tedesco nel catalogo LSF sono erogati in tedesco.",
     notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). Accordo ERA68147."
   },
   {
@@ -549,7 +588,9 @@ var METE = [
         { cosa: "Application (semestre estivo)", periodo: "entro 1 dicembre" }
       ],
     linkSito: "http://www.uni-duisburg-essen.de/",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA68151."
+    linkCatalogo: "https://www.uni-due.de/international/exchange_students.php",
+    notaDisponibilita: "I requisiti linguistici dipendono da facoltà e corsi scelti; il coordinatore di facoltà li comunica dopo la nomination.",
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA68151. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-stat-erfurt",
@@ -598,7 +639,9 @@ var METE = [
         { cosa: "Application (semestre estivo)", periodo: "entro 1 dicembre" }
       ],
     linkSito: "http://www.uni-duisburg-essen.de/",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA68150."
+    linkCatalogo: "https://www.uni-due.de/international/exchange_students.php",
+    notaDisponibilita: "I requisiti linguistici dipendono da facoltà e corsi scelti; il coordinatore di facoltà li comunica dopo la nomination.",
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA68150. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-stat-siegen",

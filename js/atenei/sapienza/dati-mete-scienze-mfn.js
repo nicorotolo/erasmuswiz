@@ -2432,6 +2432,8 @@ var METE = [
         { cosa: "Application (semestre estivo)", periodo: "entro 1 dicembre" }
       ],
     linkSito: "http://www.uni-duisburg-essen.de/",
+    linkCatalogo: "https://www.uni-due.de/international/exchange_students.php",
+    notaDisponibilita: "I requisiti linguistici dipendono da facoltà e corsi scelti; il coordinatore di facoltà li comunica dopo la nomination.",
     notePratiche: "Posti dell'accordo: 3. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA70702."
   },
   {

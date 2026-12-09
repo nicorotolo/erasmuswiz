@@ -1,0 +1,96 @@
+{
+  "CY LIMASSO02": {
+    "requisitoLingua": {
+      "url": "https://erasmus.cut.ac.cy/about/data-sheet",
+      "citazione": "Requirement: English B2 (certificate or a letter from the home university).",
+      "verificataIl": "2026-12-09"
+    },
+    "scadenzeOspitante": {
+      "url": "https://erasmus.cut.ac.cy/about/data-sheet",
+      "citazione": "Fall: nomination 31 May, application 15 Jul; Spring: nomination 31 Oct, application 1 Dec (2026/27 cycle).",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://erasmus.cut.ac.cy/about/data-sheet",
+      "citazione": "Language of instruction: Greek, with English-medium study fully supported.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "F  PARIS487": {
+    "requisitoLingua": {
+      "url": "https://international.institut-agro-rennes-angers.fr/exchange-students",
+      "citazione": "The minimum level required is B1 for exchange students (French courses); the minimum level required is B2 in English for exchange students.",
+      "verificataIl": "2026-12-09"
+    },
+    "scadenzeOspitante": {
+      "url": "https://international.institut-agro-rennes-angers.fr/exchange-students",
+      "citazione": "Autumn: nomination/application 15 April / 30 April; Spring: 15 October / 31 October.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://international.institut-agro-rennes-angers.fr/exchange-students",
+      "citazione": "List of courses [in English]: Autumn semester; List of courses [in French]: Autumn and Spring semester.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "F  ANTONY03": {
+    "scadenzeOspitante": {
+      "url": "https://www.ensae.fr/sites/default/files/actualites/INTERNATIONAL/ENSAE%20Paris%20Fact%20sheet%202026-2027.pdf",
+      "citazione": "Nomination deadlines: Fall June 1st, Spring November 1st; deadline for students: Fall June 15th, Spring November 15th.",
+      "verificataIl": "2026-12-09"
+    },
+    "linkCatalogo": {
+      "url": "https://www.ensae.fr/sites/default/files/actualites/INTERNATIONAL/ENSAE%20Paris%20Fact%20sheet%202026-2027.pdf",
+      "citazione": "Course catalogue: ENSAE Paris Engineer Program; all courses from the curriculum are available to exchange students.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.ensae.fr/sites/default/files/actualites/INTERNATIONAL/ENSAE%20Paris%20Fact%20sheet%202026-2027.pdf",
+      "citazione": "All courses from the ENSAE Paris Curriculum are available to exchange students; course selection should be consistent with academic background.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "F  VAULX-V02": {
+    "requisitoLingua": {
+      "url": "https://www.entpe.fr/sites/default/files/2023-02/ENTPE%20Erasmus%2B%20Information%20Sheet%202023_2024.pdf",
+      "citazione": "French-taught courses: at least B1/B2 CEFR; English-taught courses: at least B2 CEFR (C1 advised).",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.entpe.fr/en/study-visits",
+      "citazione": "Two English-medium pathways are available for non-degree exchange students, for Master students only, from September to the end of January.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "F  RENNES32": {
+    "linkCatalogo": {
+      "url": "https://ensai.fr/en/exchange-students/",
+      "citazione": "The list of courses for each track are available on the program pages linked below.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "D  DORTMUN01": {
+    "requisitoLingua": {
+      "url": "https://physik.tu-dortmund.de/en/international/international-students/exchange-students-with-erasmus/before-the-exchange/",
+      "citazione": "Exchange students may select courses taught in German; a minimum language proficiency level of B2 is recommended.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://physik.tu-dortmund.de/en/international/international-students/exchange-students-with-erasmus/before-the-exchange/",
+      "citazione": "Master programmes in Physics and Medical Physics are taught in English; LSF courses with a German title are taught in German.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "D  ESSEN04": {
+    "linkCatalogo": {
+      "url": "https://www.uni-due.de/international/exchange_students.php",
+      "citazione": "Course catalogues from previous semesters can be viewed online to help with course selection.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.uni-due.de/international/exchange_students.php",
+      "citazione": "Language requirements depend on the Faculty and chosen courses; the Faculty Coordinator is the best person to ask.",
+      "verificataIl": "2026-12-09"
+    }
+  }
+}

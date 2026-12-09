@@ -435,8 +435,15 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 1 giugno" },
+        { cosa: "Application (autunno)", periodo: "entro 15 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "entro 1 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 15 novembre" }
+      ],
     linkSito: "https://www.ensae.fr/",
+    linkCatalogo: "https://www.ensae.fr/sites/default/files/actualites/INTERNATIONAL/ENSAE%20Paris%20Fact%20sheet%202026-2027.pdf",
+    notaDisponibilita: "I corsi del curriculum ENSAE sono disponibili agli studenti in scambio; la selezione deve essere coerente con il percorso accademico.",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA68237."
   },
   {
@@ -504,8 +511,15 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 1 giugno" },
+        { cosa: "Application (autunno)", periodo: "entro 15 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "entro 1 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 15 novembre" }
+      ],
     linkSito: "https://www.ensae.fr/",
+    linkCatalogo: "https://www.ensae.fr/sites/default/files/actualites/INTERNATIONAL/ENSAE%20Paris%20Fact%20sheet%202026-2027.pdf",
+    notaDisponibilita: "I corsi del curriculum ENSAE sono disponibili agli studenti in scambio; la selezione deve essere coerente con il percorso accademico.",
     notePratiche: "Posti dell'accordo: 1. Accordo ERA68236."
   },
   {
@@ -534,6 +548,7 @@ var METE = [
     linkSito: "https://www.ensai.fr/",
     notaDisponibilita: "A causa di sovrapposizioni d'orario, è generalmente impossibile combinare corsi di programmi o anni diversi; la selezione è limitata alle classi dello specifico track assegnato.",
 
+    linkCatalogo: "https://ensai.fr/en/exchange-students/",
     notePratiche: "Posti dell'accordo: 3. Accordo ERA68273."
   },
   {
@@ -797,7 +812,9 @@ var METE = [
       { numero: 2, mesi: 6, livello: "L", note: "" },
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Tedesco", livello: "B2", condizione: "per seguire corsi in tedesco" }
+      ], fonte: "https://physik.tu-dortmund.de/en/international/international-students/exchange-students-with-erasmus/before-the-exchange/", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Wintersemester (Oktober bis Februar)", periodo: "15. Mai" },
@@ -805,6 +822,7 @@ var METE = [
       ],
     linkSito: "http://www.tu-dortmund.de",
     linkCatalogo: "https://international.tu-dortmund.de/incomings/austauschstudierende/erasmus/kurse/kurskatalog/",
+    notaDisponibilita: "Sono disponibili corsi Master in inglese; i corsi con titolo tedesco nel catalogo LSF sono erogati in tedesco.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68148."
   },
   {
