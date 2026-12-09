@@ -783,9 +783,15 @@ var METE = [
       { numero: 2, mesi: 5, livello: "L", note: "" },
       { numero: 2, mesi: 5, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" },
+        { lingua: "Turco", livello: "B2", condizione: "per corsi in turco" }
+      ], fonte: "https://isbirligi.comu.edu.tr/infopack-for-incoming-students/application-first-steps-student-r37.html", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Candidatura (autunno)", periodo: "entro 15 luglio" },
+        { cosa: "Candidatura (primavera)", periodo: "entro 15 dicembre" }
+      ],
     linkSito: "http://www.comu.edu.tr/en/",
     linkCatalogo: "https://courses.comu.edu.tr/",
 

@@ -1457,13 +1457,16 @@ var METE = [
     posti: [
       { numero: 2, mesi: 10, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ALL", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "per gli studi di scambio" }
+      ], fonte: "https://www.oru.se/english/study/exchange-studies/faq-exchange-studies/", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "application window", periodo: "mid-March to mid-April and mid-September to mid-October" }
       ],
     linkSito: "http://www.oru.se/exchange",
     linkCatalogo: "https://www.oru.se/english/study/exchange-studies/courses-for-exchange-students/course-catalogue-for-exchange-students/",
+    notaDisponibilita: "Alloggio nel campus garantito agli studenti exchange se la domanda è presentata correttamente entro la scadenza.",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA68354."
   },
   {
@@ -1478,9 +1481,17 @@ var METE = [
     posti: [
       { numero: 2, mesi: 6, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B1", condizione: "lingua di insegnamento" },
+        { lingua: "Turco", livello: "B1", condizione: "lingua di insegnamento" }
+      ], fonte: "https://api.kocaeli.edu.tr/api/FileOperation?filePath=1031%2FNews%2FFiles%2F2024%2F10%2F20241004_72a53_iiap-leiria01-887.pdf", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 30 giugno" },
+        { cosa: "Candidatura (autunno)", periodo: "entro 31 luglio" },
+        { cosa: "Nomination (primavera)", periodo: "entro 30 novembre" },
+        { cosa: "Candidatura (primavera)", periodo: "entro 31 dicembre" }
+      ],
     linkSito: "http://www.kocaeli.edu.tr/",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA68367."
   },
@@ -1497,9 +1508,15 @@ var METE = [
       { numero: 2, mesi: 6, livello: "L", note: "" },
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" },
+        { lingua: "Turco", livello: "B2", condizione: "per corsi in turco" }
+      ], fonte: "https://isbirligi.comu.edu.tr/infopack-for-incoming-students/application-first-steps-student-r37.html", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Candidatura (autunno)", periodo: "entro 15 luglio" },
+        { cosa: "Candidatura (primavera)", periodo: "entro 15 dicembre" }
+      ],
     linkSito: "http://www.comu.edu.tr/en/",
     linkCatalogo: "https://courses.comu.edu.tr/",
 
@@ -1520,9 +1537,15 @@ var METE = [
       { numero: 2, mesi: 6, livello: "L", note: "" },
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" },
+        { lingua: "Turco", livello: "B2", condizione: "per corsi in turco" }
+      ], fonte: "https://isbirligi.comu.edu.tr/infopack-for-incoming-students/application-first-steps-student-r37.html", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Candidatura (autunno)", periodo: "entro 15 luglio" },
+        { cosa: "Candidatura (primavera)", periodo: "entro 15 dicembre" }
+      ],
     linkSito: "http://www.comu.edu.tr/en/",
     linkCatalogo: "https://courses.comu.edu.tr/",
 

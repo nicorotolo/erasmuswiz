@@ -1,0 +1,38 @@
+{
+  "S  OREBRO01": {
+    "requisitoLingua": {
+      "url": "https://www.oru.se/english/study/exchange-studies/faq-exchange-studies/",
+      "citazione": "Exchange studies at Örebro University requires that your English proficiency correspond to at least B2 level in the Common European Framework of Reference for Languages (CEFR).",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.oru.se/english/study/exchange-studies/housing-for-exchange-students/",
+      "citazione": "As an exchange student, you are guaranteed housing at Campus Örebro on the condition that your housing application is submitted correctly and received on time.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "TR KOCAELI02": {
+    "requisitoLingua": {
+      "url": "https://api.kocaeli.edu.tr/api/FileOperation?filePath=1031%2FNews%2FFiles%2F2024%2F10%2F20241004_72a53_iiap-leiria01-887.pdf",
+      "citazione": "TR KOCAELI02 | English | Turkish | B1 | B2",
+      "verificataIl": "2026-12-09"
+    },
+    "scadenzeOspitante": {
+      "url": "https://api.kocaeli.edu.tr/api/FileOperation?filePath=1031%2FNews%2FFiles%2F2024%2F10%2F20241004_72a53_iiap-leiria01-887.pdf",
+      "citazione": "Incoming student nominations: Autumn 06/30, Spring 11/30; applications: Autumn 07/31, Spring 12/31.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "TR CANAKKA01": {
+    "requisitoLingua": {
+      "url": "https://isbirligi.comu.edu.tr/infopack-for-incoming-students/application-first-steps-student-r37.html",
+      "citazione": "Language certificate B2+ in English, Turkish or in the language you are going to study at COMU.",
+      "verificataIl": "2026-12-09"
+    },
+    "scadenzeOspitante": {
+      "url": "https://isbirligi.comu.edu.tr/infopack-for-incoming-students/application-first-steps-student-r37.html",
+      "citazione": "For Autumn Term: 15 July. For Spring Term: 15 December.",
+      "verificataIl": "2026-12-09"
+    }
+  }
+}
