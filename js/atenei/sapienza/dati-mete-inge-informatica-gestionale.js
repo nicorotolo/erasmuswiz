@@ -597,10 +597,17 @@ var METE = [
     posti: [
       { numero: 2, mesi: 10, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ALL", figli: [
+        { lingua: "Francese", livello: "B1", condizione: "minimo per iniziare le lezioni di un programma insegnato in tutto o in parte in francese; B2 fortemente raccomandato" }
+      ], fonte: "https://www.telecom-paris.fr/en/international/students/before-your-arrival", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno)", periodo: "da gennaio al 15 aprile" },
+        { cosa: "Application (primavera)", periodo: "da aprile al 1 novembre" }
+      ],
     linkSito: "https://www.telecom-paris.fr/",
+    linkCatalogo: "https://synapses.telecom-paris.fr/catalogue",
+    notaDisponibilita: "L'iscrizione ai corsi dipende dalla disponibilità dei posti; alcuni corsi possono non aprire per numero insufficiente di iscritti.",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA68264."
   },
   {
@@ -648,7 +655,7 @@ var METE = [
       ],
     linkSito: "https://www.uni-luebeck.de/universitaet/universitaet.html",
     linkCatalogo: "https://univis.uni-luebeck.de/",
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68162."
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68162. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-diag-braunsc",
@@ -716,9 +723,16 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 15 maggio" },
+        { cosa: "Application (autunno)", periodo: "entro 30 maggio" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 ottobre" },
+        { cosa: "Application (primavera)", periodo: "entro 30 ottobre" }
+      ],
     linkSito: "https://www.h-brs.de/de",
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68167."
+    linkCatalogo: "https://www.h-brs.de/en/inf/english-study-program",
+    notaDisponibilita: "Gli exchange possono scegliere corsi dell'area disciplinare coperta dall'accordo; alcuni corsi possono variare. Per Informatica sono disponibili corsi in inglese, ma l'offerta viene finalizzata a metà luglio (inverno) e a fine gennaio (estate).",
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68167. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-diag-aachen",
@@ -765,7 +779,7 @@ var METE = [
     scadenzeOspitante: [],
     linkSito: "http://www.uni-karlsruhe.de",
     linkCatalogo: "https://campus.studium.kit.edu/events/catalog.php",
-    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68158."
+    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68158. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-diag-aachen-2",
@@ -812,7 +826,7 @@ var METE = [
     scadenzeOspitante: [],
     linkSito: "http://www.uni-karlsruhe.de",
     linkCatalogo: "https://campus.studium.kit.edu/events/catalog.php",
-    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68157."
+    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68157. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-diag-koln",
@@ -882,7 +896,9 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://www.uni-paderborn.de/",
-    notePratiche: "Posti dell'accordo: 4. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68164."
+    linkCatalogo: "https://paul.uni-paderborn.de",
+    notaDisponibilita: "In generale gli exchange possono scegliere tutti i corsi; l'offerta del semestre successivo viene pubblicata circa due mesi prima dell'inizio delle lezioni (metà gennaio per estate, metà luglio per inverno).",
+    notePratiche: "Posti dell'accordo: 4. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68164. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-diag-wildau",

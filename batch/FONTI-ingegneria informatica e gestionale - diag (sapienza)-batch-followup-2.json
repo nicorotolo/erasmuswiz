@@ -1,0 +1,53 @@
+{
+  "F  PARIS083": {
+    "requisitoLingua": {
+      "url": "https://www.telecom-paris.fr/en/international/students/before-your-arrival",
+      "citazione": "If your programme is taught partly or entirely in French, a B2 level (CEFR) is strongly recommended... A minimum B1 level is required to start classes in September.",
+      "verificataIl": "2026-12-09"
+    },
+    "scadenzeOspitante": {
+      "url": "https://www.telecom-paris.fr/en/engineering/application?dest=deadlines",
+      "citazione": "Non-Degree Course (Exchange Program): Fall Intake: Apply between January and April 15; Spring Intake: Apply between April and November 1.",
+      "verificataIl": "2026-12-09"
+    },
+    "linkCatalogo": {
+      "url": "https://synapses.telecom-paris.fr/catalogue",
+      "citazione": "Catalogo corsi ufficiale SynapseS di Télécom Paris.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.telecom-paris.fr/wp-content-EvDsK19/uploads/2025/08/Information-Sheet-Mobility-programs-Telecom-Paris.pdf",
+      "citazione": "course enrollment is subject to availability of places and some courses may eventually not open due to a lack of interest from students.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "D  ST-AUGU02": {
+    "scadenzeOspitante": {
+      "url": "https://www.h-brs.de/en/erasmus-incoming",
+      "citazione": "Exchange students must be nominated ... by 15th October for summer and by 15th May for winter; apply ... by 30th October and 30th May respectively.",
+      "verificataIl": "2026-12-09"
+    },
+    "linkCatalogo": {
+      "url": "https://www.h-brs.de/en/inf/english-study-program",
+      "citazione": "La pagina del Dipartimento di Computer Science rimanda alle descrizioni dei moduli in inglese e al course catalog (Vorlesungsverzeichnis).",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.h-brs.de/en/inf/english-study-program",
+      "citazione": "course offerings will not be finalized until mid of July (winter term) and the end of January (summer term); elective courses depend on registrations.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "D  PADERBO01": {
+    "linkCatalogo": {
+      "url": "https://www.uni-paderborn.de/en/studies/international-office/incoming-exchange-students/studium-und-kurswahl",
+      "citazione": "You can find all the courses on offer in our campus management system PAUL.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.uni-paderborn.de/en/studies/international-office/incoming-exchange-students/studium-und-kurswahl",
+      "citazione": "As an exchange student, you can generally choose from all courses offered ... courses for the coming semester are published approximately two months before the start.",
+      "verificataIl": "2026-12-09"
+    }
+  }
+}
