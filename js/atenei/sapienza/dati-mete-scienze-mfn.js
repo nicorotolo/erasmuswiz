@@ -1153,6 +1153,7 @@ var METE = [
     linkSito: "http://www.inpg.fr",
     notaDisponibilita: "Non è possibile seguire corsi presso altre scuole del gruppo Grenoble INP.",
 
+    linkCatalogo: "https://formations.univ-grenoble-alpes.fr/fr/catalogue-de-cours.html",
     notePratiche: "Posti dell'accordo: 1. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA70798."
   },
   {
@@ -1391,6 +1392,7 @@ var METE = [
     linkSito: "http://www.inpg.fr",
     notaDisponibilita: "Non è possibile seguire corsi presso altre scuole del gruppo Grenoble INP.",
 
+    linkCatalogo: "https://formations.univ-grenoble-alpes.fr/fr/catalogue-de-cours.html",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA70799."
   },
   {
@@ -1417,6 +1419,7 @@ var METE = [
     linkSito: "http://www.inpg.fr",
     notaDisponibilita: "Non è possibile seguire corsi presso altre scuole del gruppo Grenoble INP.",
 
+    linkCatalogo: "https://formations.univ-grenoble-alpes.fr/fr/catalogue-de-cours.html",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA70800."
   },
   {
@@ -2516,6 +2519,7 @@ var METE = [
     linkSito: "https://www.uni-siegen.de/start/",
     linkCatalogo: "https://unisono.uni-siegen.de",
 
+    notaDisponibilita: "Il catalogo dei corsi del semestre viene pubblicato circa 10 settimane prima dell'inizio: verificare l'offerta prima della partenza.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA70728."
   },
   {
@@ -2894,6 +2898,7 @@ var METE = [
     linkSito: "https://www.uni-siegen.de/start/",
     linkCatalogo: "https://unisono.uni-siegen.de",
 
+    notaDisponibilita: "Il catalogo dei corsi del semestre viene pubblicato circa 10 settimane prima dell'inizio: verificare l'offerta prima della partenza.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA70729."
   },
   {
@@ -3023,6 +3028,7 @@ var METE = [
     linkSito: "https://www.uni-siegen.de/start/",
     linkCatalogo: "https://unisono.uni-siegen.de",
 
+    notaDisponibilita: "Il catalogo dei corsi del semestre viene pubblicato circa 10 settimane prima dell'inizio: verificare l'offerta prima della partenza.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA70727."
   },
   {

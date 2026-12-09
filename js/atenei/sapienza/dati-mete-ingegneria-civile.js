@@ -351,6 +351,7 @@ var METE = [
     linkSito: "http://www.inpg.fr",
     notaDisponibilita: "Non è possibile seguire corsi presso altre scuole del gruppo Grenoble INP.",
 
+    linkCatalogo: "https://formations.univ-grenoble-alpes.fr/fr/catalogue-de-cours.html",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA69231."
   },
   {

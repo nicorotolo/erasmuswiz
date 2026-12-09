@@ -389,6 +389,7 @@ var METE = [
     linkSito: "http://www.inpg.fr",
     notaDisponibilita: "Non è possibile seguire corsi presso altre scuole del gruppo Grenoble INP.",
 
+    linkCatalogo: "https://formations.univ-grenoble-alpes.fr/fr/catalogue-de-cours.html",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA68245."
   },
   {
@@ -414,6 +415,7 @@ var METE = [
     linkSito: "http://www.inpg.fr",
     notaDisponibilita: "Non è possibile seguire corsi presso altre scuole del gruppo Grenoble INP.",
 
+    linkCatalogo: "https://formations.univ-grenoble-alpes.fr/fr/catalogue-de-cours.html",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA71484."
   },
   {
@@ -442,6 +444,7 @@ var METE = [
     linkSito: "https://www.uni-siegen.de/start/",
     linkCatalogo: "https://unisono.uni-siegen.de",
 
+    notaDisponibilita: "Il catalogo dei corsi del semestre viene pubblicato circa 10 settimane prima dell'inizio: verificare l'offerta prima della partenza.",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA68166."
   },
   {
@@ -494,7 +497,7 @@ var METE = [
     linkCatalogo: "https://www.hswt.de/en/study/study-offer",
 
     notaDisponibilita: "Du kannst Lehrveranstaltungen nur an einem der beiden HSWT Standorte besuchen.",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA71677."
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA71677. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-inf-koln",
@@ -509,10 +512,17 @@ var METE = [
       { numero: 2, mesi: 10, livello: "L", note: "" },
       { numero: 2, mesi: 10, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B1", condizione: "per corsi in inglese" },
+        { lingua: "Tedesco", livello: "B1", condizione: "per corsi in tedesco" }
+      ], fonte: "https://www.th-koeln.de/en/international_office/information-for-partners_136227.php", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno)", periodo: "entro 1 maggio" },
+        { cosa: "Application (primavera)", periodo: "entro 1 novembre" }
+      ],
     linkSito: "http://www.fh-koeln.de",
+    notaDisponibilita: "La lingua richiesta deve essere già raggiunta al momento della domanda; alcuni corsi richiedono un livello superiore.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68160."
   },
   {
@@ -696,6 +706,8 @@ var METE = [
         { cosa: "Semester 2 Application Deadline", periodo: "16 October" }
       ],
     linkSito: "https://www.setu.ie/",
+    linkCatalogo: "https://www.setu.ie/global/global-mobility/erasmus-and-non-eu-exchange/erasmus-incoming-students/ects-module-guide",
+    notaDisponibilita: "Per gli scambi sono disponibili moduli nelle aree Computing and Mathematics; verificare il modulo e il campus nel catalogo ECTS.",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA68383."
   },
   {
@@ -740,11 +752,16 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 20 maggio" },
+        { cosa: "Application (autunno)", periodo: "entro 31 maggio" },
+        { cosa: "Nomination (primavera)", periodo: "entro 20 ottobre" },
+        { cosa: "Application (primavera)", periodo: "entro 31 ottobre" }
+      ],
     linkSito: "http://www.univ.rzeszow.pl",
     linkCatalogo: "https://ur.edu.pl/en/courses",
 
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68341."
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68341. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-inf-lodz",

@@ -471,6 +471,7 @@ var METE = [
     linkSito: "http://www.inpg.fr",
     notaDisponibilita: "Non è possibile seguire corsi presso altre scuole del gruppo Grenoble INP.",
 
+    linkCatalogo: "https://formations.univ-grenoble-alpes.fr/fr/catalogue-de-cours.html",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA68244."
   },
   {
@@ -797,10 +798,17 @@ var METE = [
       { numero: 2, mesi: 10, livello: "L", note: "" },
       { numero: 2, mesi: 10, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B1", condizione: "per corsi in inglese" },
+        { lingua: "Tedesco", livello: "B1", condizione: "per corsi in tedesco" }
+      ], fonte: "https://www.th-koeln.de/en/international_office/information-for-partners_136227.php", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno)", periodo: "entro 1 maggio" },
+        { cosa: "Application (primavera)", periodo: "entro 1 novembre" }
+      ],
     linkSito: "http://www.fh-koeln.de",
+    notaDisponibilita: "La lingua richiesta deve essere già raggiunta al momento della domanda; alcuni corsi richiedono un livello superiore.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68159."
   },
   {

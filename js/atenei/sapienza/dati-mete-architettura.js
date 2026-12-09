@@ -973,6 +973,7 @@ var METE = [
       ],
     linkSito: "http://www.fh-koeln.de",
 
+    notaDisponibilita: "La lingua richiesta deve essere già raggiunta al momento della domanda; alcuni corsi richiedono un livello superiore.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Ulteriore accordo distinto con lo stesso ateneo (promotore Alessandra Battisti)."
   },
   {
@@ -1396,6 +1397,7 @@ var METE = [
       ],
     linkSito: "http://www.fh-koeln.de",
 
+    notaDisponibilita: "La lingua richiesta deve essere già raggiunta al momento della domanda; alcuni corsi richiedono un livello superiore.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Ulteriore accordo distinto con lo stesso ateneo (promotore Angela Giambattista)."
   },
   {

@@ -1,0 +1,52 @@
+{
+  "F  GRENOBL22": {
+    "linkCatalogo": {
+      "url": "https://iut1.univ-grenoble-alpes.fr/services-aux-usagers/international/studying-at-iut1-grenoble/",
+      "citazione": "Course catalogue open to exchange students on the following link : https://formations.univ-grenoble-alpes.fr/fr/catalogue-de-cours.html",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "D  SIEGEN01": {
+    "notaDisponibilita": {
+      "url": "https://www.uni-siegen.de/en/international-exchange-students",
+      "citazione": "The courses offered in the coming semester will be published approx. 10 weeks before the start of the semester on unisono.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "D  KOLN04": {
+    "requisitoLingua": {
+      "url": "https://www.th-koeln.de/en/international_office/information-for-partners_136227.php",
+      "citazione": "Exchange students need a level of at least B1 (CEFR) in the language of instruction. A few study programs require an even higher level.",
+      "verificataIl": "2026-12-09"
+    },
+    "scadenzeOspitante": {
+      "url": "https://www.th-koeln.de/en/international_office/information-for-partners_136227.php",
+      "citazione": "the required language level has to be reached by the application deadline (May 1 / November 1)",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.th-koeln.de/en/international_office/before-the-mobility-btm_127961.php",
+      "citazione": "You must already have the required knowledge of the working language of your chosen degree programme at the time of application!",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "IRLSETU01": {
+    "linkCatalogo": {
+      "url": "https://www.setu.ie/global/global-mobility/erasmus-and-non-eu-exchange/erasmus-incoming-students/ects-module-guide",
+      "citazione": "ECTS Module Guide ... Computing and Mathematics",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.setu.ie/global/global-mobility/erasmus-and-non-eu-exchange/erasmus-incoming-students/ects-module-guide",
+      "citazione": "Computing and Mathematics",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "PL RZESZOW02": {
+    "scadenzeOspitante": {
+      "url": "https://www.ur.edu.pl/en/information-before",
+      "citazione": "Winter semester ... Nomination deadline 20 May ... Deadline for application 31 May; Summer semester ... Nomination deadline 20 October ... Deadline for application 31 October.",
+      "verificataIl": "2026-12-09"
+    }
+  }
+}

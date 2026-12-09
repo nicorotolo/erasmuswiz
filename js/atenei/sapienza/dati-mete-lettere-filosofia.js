@@ -3753,6 +3753,7 @@ var METE = [
     linkSito: "https://www.uni-siegen.de/start/",
     linkCatalogo: "https://unisono.uni-siegen.de",
 
+    notaDisponibilita: "Il catalogo dei corsi del semestre viene pubblicato circa 10 settimane prima dell'inizio: verificare l'offerta prima della partenza.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA71087."
   },
   {
