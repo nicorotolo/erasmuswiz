@@ -402,6 +402,7 @@ var METE = [
     linkSito: "http://www.supaero.fr",
     notaDisponibilita: "Il programma di ingegneria è interamente insegnato in lingua francese.",
 
+    linkCatalogo: "https://www.isae-supaero.fr/wp-content/uploads/2026/11/2026-27_Offre-de-formation_ISAE-SUPAERO.pdf",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA69260."
   },
   {

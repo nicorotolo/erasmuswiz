@@ -1,0 +1,45 @@
+{
+  "B  NAMUR01": {
+    "requisitoLingua": {
+      "url": "https://www.unamur.be/sites/default/files/2024-11/factsheet_2024-2025_vf_1.pdf",
+      "citazione": "Language requirements: French B1 (if the LA contains courses taught in French); English B1 (if the LA contains courses taught in English).",
+      "verificataIl": "2026-12-09"
+    },
+    "linkCatalogo": {
+      "url": "https://www.unamur.be/en/international/mobility/in/students-exchange/courses-learning-agreement",
+      "citazione": "Course catalog: the search can be carried out by faculty or by program and study cycle.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "F  CERGY01": {
+    "requisitoLingua": {
+      "url": "https://www.etsit.upm.es/fileadmin/documentos/servicios/internacionales/alumnosETSIT/universidades/Francia/ENSEA_Institutional_Factsheet_2025-2026.pdf",
+      "citazione": "LANGUAGE REQUIREMENTS: French: B1 certificate; English: B2 certificate.",
+      "verificataIl": "2026-12-09"
+    },
+    "scadenzeOspitante": {
+      "url": "https://www.etsit.upm.es/fileadmin/documentos/servicios/internacionales/alumnosETSIT/universidades/Francia/ENSEA_Institutional_Factsheet_2025-2026.pdf",
+      "citazione": "Fall: nomination May 15 for non-EU / June 1 for EU, application June 1 for non-EU / June 15 for EU; spring: nomination October 15, application October 31.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.ensea.fr/en/formations/etudiant-ingenieur",
+      "citazione": "The international program is taught entirely in English during the last two years; two third-year specialties are taught entirely in English.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "F  TOULOUS16": {
+    "linkCatalogo": {
+      "url": "https://www.isae-supaero.fr/wp-content/uploads/2026/11/2026-27_Offre-de-formation_ISAE-SUPAERO.pdf",
+      "citazione": "Offre de formation 2026-2027 ISAE-SUPAERO, con i percorsi e i moduli dell'istituto.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "F  ANTONY03": {
+    "requisitoLingua": {
+      "url": "https://www.ensae.fr/sites/default/files/pages/documents/2026-02/ENSAE%20Paris%20Fact%20sheet%202026-2027.pdf",
+      "citazione": "B2 is the recommended level for the language of tuition of the selected course.",
+      "verificataIl": "2026-12-09"
+    }
+  }
+}

@@ -108,7 +108,10 @@ var METE = [
       { numero: 2, mesi: 5, livello: "L", note: "" },
       { numero: 2, mesi: 5, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Francese", livello: "B1", condizione: "per corsi in francese" },
+        { lingua: "Inglese", livello: "B1", condizione: "per corsi in inglese" }
+      ], fonte: "https://www.unamur.be/sites/default/files/2024-11/factsheet_2024-2025_vf_1.pdf", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Nomination (autumn term or throughout the academic year)", periodo: "April 30" },
@@ -119,6 +122,7 @@ var METE = [
     linkSito: "https://www.unamur.be/en",
     notaDisponibilita: "In general, all courses are open to exchange students, with the exception of first-year courses, Master's thesis-related courses and some laboratories.",
 
+    linkCatalogo: "https://www.unamur.be/en/international/mobility/in/students-exchange/courses-learning-agreement",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68120."
   },
   {
@@ -145,7 +149,7 @@ var METE = [
 
     notaDisponibilita: "I corsi si svolgono solo se il numero di studenti iscritti è superiore a 6.",
 
-    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68125."
+    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68125. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-diag-tartu",
@@ -290,12 +294,21 @@ var METE = [
     posti: [
       { numero: 5, mesi: 12, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Francese", livello: "B1", condizione: "per corsi in francese" },
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" }
+      ], fonte: "https://www.etsit.upm.es/fileadmin/documentos/servicios/internacionales/alumnosETSIT/universidades/Francia/ENSEA_Institutional_Factsheet_2025-2026.pdf", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 1 giugno" },
+        { cosa: "Application (autunno)", periodo: "entro 15 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 ottobre" },
+        { cosa: "Application (primavera)", periodo: "entro 31 ottobre" }
+      ],
     linkSito: "https://www.ensea.fr/",
     linkCatalogo: "https://www.ensea.fr/sites/default/files/content/pages/documents/2026-08/FAME_Course%20Description_2027.pdf",
-    notePratiche: "Posti dell'accordo: 5. Accordo ERA68241."
+    notaDisponibilita: "Corsi in inglese disponibili a livello Master (2° e 3° anno ENSEA); l'insegnamento è principalmente in francese.",
+    notePratiche: "Posti dell'accordo: 5. Accordo ERA68241. || Scadenze: basate su 2025/26"
   },
   {
     id: "sap-diag-cergy-2",
@@ -310,12 +323,21 @@ var METE = [
       { numero: 2, mesi: 12, livello: "L", note: "" },
       { numero: 2, mesi: 12, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Francese", livello: "B1", condizione: "per corsi in francese" },
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" }
+      ], fonte: "https://www.etsit.upm.es/fileadmin/documentos/servicios/internacionales/alumnosETSIT/universidades/Francia/ENSEA_Institutional_Factsheet_2025-2026.pdf", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 1 giugno" },
+        { cosa: "Application (autunno)", periodo: "entro 15 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 ottobre" },
+        { cosa: "Application (primavera)", periodo: "entro 31 ottobre" }
+      ],
     linkSito: "https://www.ensea.fr/",
     linkCatalogo: "https://www.ensea.fr/sites/default/files/content/pages/documents/2026-08/FAME_Course%20Description_2027.pdf",
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68242."
+    notaDisponibilita: "Corsi in inglese disponibili a livello Master (2° e 3° anno ENSEA); l'insegnamento è principalmente in francese.",
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68242. || Scadenze: basate su 2025/26"
   },
   {
     id: "sap-diag-noisy",
@@ -395,6 +417,7 @@ var METE = [
     linkSito: "http://www.supaero.fr",
     notaDisponibilita: "Il programma di ingegneria è interamente insegnato in lingua francese.",
 
+    linkCatalogo: "https://www.isae-supaero.fr/wp-content/uploads/2026/11/2026-27_Offre-de-formation_ISAE-SUPAERO.pdf",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA68279."
   },
   {
@@ -435,7 +458,10 @@ var METE = [
     posti: [
       { numero: 2, mesi: 10, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Francese", livello: "B2", condizione: "per corsi in francese" },
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" }
+      ], fonte: "https://www.ensae.fr/sites/default/files/pages/documents/2026-02/ENSAE%20Paris%20Fact%20sheet%202026-2027.pdf", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Nomination (autunno)", periodo: "entro 1 giugno" },
@@ -514,7 +540,10 @@ var METE = [
     posti: [
       { numero: 1, mesi: 10, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Francese", livello: "B2", condizione: "per corsi in francese" },
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" }
+      ], fonte: "https://www.ensae.fr/sites/default/files/pages/documents/2026-02/ENSAE%20Paris%20Fact%20sheet%202026-2027.pdf", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Nomination (autunno)", periodo: "entro 1 giugno" },

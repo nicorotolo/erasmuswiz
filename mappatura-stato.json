@@ -4,28 +4,13 @@
   "note": "File di stato per la mappatura automatica delle mete Erasmus. Aggiornato da ogni run della GitHub Action. NON modificare manualmente salvo emergenze.",
   "universitaCorrente": "Sapienza Roma",
   "dipartimentoCorrente": "Informatica (Sapienza)",
-  "runCompletati": 367,
+  "runCompletati": 368,
   "config": {
     "maxTentativiLingua": 2,
     "sogliaAvanzamentoDipartimento": 0.85,
     "_nota": "Una meta lingua dopo maxTentativiLingua ricerche infruttuose va in linguaNonTrovabile. Un dipartimento avanza se pendingScadenze e pendingLingua sono vuoti, OPPURE se le restanti pendingLingua sono tutte in linguaNonTrovabile e completate/totale >= sogliaAvanzamentoDipartimento."
   },
   "prossimiBatch": [
-    {
-      "id": "ingegneria informatica e gestionale - diag (sapienza)-batch-followup-1",
-      "priorita": 6,
-      "dipartimento": "Ingegneria informatica e gestionale - DIAG (Sapienza)",
-      "descrizione": "Ingegneria informatica e gestionale - DIAG (Sapienza) - follow-up pending",
-      "tipo": "scadenze+lingua",
-      "mete": [
-        "B  NAMUR01",
-        "BG VARNA04",
-        "F  CERGY01",
-        "F  TOULOUS16",
-        "F  ANTONY03",
-        "F  GRENOBL22"
-      ]
-    },
     {
       "id": "ingegneria informatica e gestionale - diag (sapienza)-batch-followup-2",
       "priorita": 6,
@@ -1113,7 +1098,7 @@
       "fileJs": "js/atenei/sapienza/dati-mete-scienze-statistiche.js",
       "stato": "completo",
       "totale": 38,
-      "completate": 27,
+      "completate": 29,
       "pendingScadenze": [],
       "pendingLingua": [],
       "tentativiLingua": {
@@ -1166,9 +1151,8 @@
       "fileJs": "js/atenei/sapienza/dati-mete-inge-informatica-gestionale.js",
       "stato": "in_corso",
       "totale": 58,
-      "completate": 35,
+      "completate": 40,
       "pendingScadenze": [
-        "F  CERGY01",
         "F  PARIS083",
         "D  ST-AUGU02",
         "D  KARLSRU01",
@@ -1179,10 +1163,6 @@
         "TR CANAKKA01"
       ],
       "pendingLingua": [
-        "B  NAMUR01",
-        "BG VARNA04",
-        "F  CERGY01",
-        "F  ANTONY03",
         "F  PARIS083",
         "D  LUBECK01",
         "D  ST-AUGU02",
@@ -1197,12 +1177,7 @@
       ],
       "tentativiLingua": {
         "E  VALLADO03": 2,
-        "B  NAMUR01": 1,
-        "BG VARNA04": 1,
-        "F  CERGY01": 1,
-        "F  TOULOUS16": 1,
-        "F  ANTONY03": 1,
-        "F  GRENOBL22": 1,
+        "BG VARNA04": 2,
         "F  PARIS083": 1,
         "F  NANTES07": 1,
         "D  LUBECK01": 1,
@@ -1220,7 +1195,8 @@
         "TR CANAKKA01": 1
       },
       "linguaNonTrovabile": [
-        "E  VALLADO03"
+        "E  VALLADO03",
+        "BG VARNA04"
       ],
       "ateneo": "Sapienza Roma"
     },
@@ -4009,6 +3985,12 @@
       "data": "2026-12-09",
       "mete": 2,
       "note": "Informatica (Sapienza) informatica (sapienza)-batch-followup-3: merge automatico via applica-batch.mjs."
+    },
+    {
+      "batch": 368,
+      "data": "2026-12-09",
+      "mete": 6,
+      "note": "Ingegneria informatica e gestionale - DIAG (Sapienza) ingegneria informatica e gestionale - diag (sapienza)-batch-followup-1: merge automatico via applica-batch.mjs (+3 blocchi propagati ad altri dipartimenti)."
     }
   ],
   "storicoBatch": [
