@@ -1,0 +1,74 @@
+{
+  "D  ERFURT05": {
+    "requisitoLingua": {
+      "url": "https://www.uni-erfurt.de/fileadmin/Hauptseiten/International/Incoming/Factsheets_Austauschstudium/FACTSHEET_Exchange_Studies_WS26.pdf",
+      "citazione": "For German-taught courses, you need at least B1. For English-taught courses, you need at least B2.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "D  SIEGEN01": {
+    "requisitoLingua": {
+      "url": "https://www.uni-siegen.de/incoming/exchange/program/downloads/dokumente/application_guide_%28english%29.pdf",
+      "citazione": "For most of our programs a B2 level in German or English is required.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "PL OPOLE01": {
+    "requisitoLingua": {
+      "url": "https://erasmusplus.uni.opole.pl/before-arrival/",
+      "citazione": "all candidates ... must provide us with an official English Proficiency Certificate with at least B1.",
+      "verificataIl": "2026-12-09"
+    },
+    "scadenzeOspitante": {
+      "url": "https://erasmusplus.uni.opole.pl/before-arrival/",
+      "citazione": "Autumn term: 15th May; Spring term: 15th October.",
+      "verificataIl": "2026-12-09"
+    },
+    "linkCatalogo": {
+      "url": "https://erasmusplus.uni.opole.pl/before-arrival/",
+      "citazione": "The courses are all listed in our USOS system.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://erasmusplus.uni.opole.pl/before-arrival/",
+      "citazione": "the list of courses may change, and there is a possibilty that some of the courses won’t be available.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "TR ISTANBU10": {
+    "requisitoLingua": {
+      "url": "https://erasmusoffice.ticaret.edu.tr/erasmus-2/how-to-apply/",
+      "citazione": "Language Certificate (minimum English B2)",
+      "verificataIl": "2026-12-09"
+    },
+    "scadenzeOspitante": {
+      "url": "https://erasmusoffice.ticaret.edu.tr/erasmus-2/how-to-apply/",
+      "citazione": "Nomination: Fall ... 1st July; Application: Fall ... 15th July; Nomination: Spring ... 15th November; Application: Spring ... 30th November.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "TR ISTANBU06": {
+    "linkCatalogo": {
+      "url": "https://msgsu.edu.tr/international/erasmus-incoming-student-infosheet/",
+      "citazione": "2026 – 2027 Academic Year Course Catalog",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://msgsu.edu.tr/wp-content/uploads/2026/08/Erasmus-Incoming-Students-Info-Sheet.pdf",
+      "citazione": "get in touch with the Departmental Coordinator for the course list before you arrange your OLA.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "TR ISTANBU04": {
+    "requisitoLingua": {
+      "url": "https://erasmus.itu.edu.tr/incoming-student-staff/ka131-program-countries/student-mobility-for-studies/application-procedure",
+      "citazione": "Prospective student’s language score must be at least B1 level (Intermediate) according to CEFR standards.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://erasmus.itu.edu.tr/incoming-student-staff/ka-171-partner-countries/student-mobility-for-studies/academic-information/course-catalogue",
+      "citazione": "Erasmus students need to register for the English courses. The course codes ending with ‘E’ are offered in English.",
+      "verificataIl": "2026-12-09"
+    }
+  }
+}

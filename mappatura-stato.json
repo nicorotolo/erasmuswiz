@@ -3,29 +3,14 @@
   "aggiornato": "2026-12-09",
   "note": "File di stato per la mappatura automatica delle mete Erasmus. Aggiornato da ogni run della GitHub Action. NON modificare manualmente salvo emergenze.",
   "universitaCorrente": "Sapienza Roma",
-  "dipartimentoCorrente": "Lettere e Filosofia (Sapienza)",
-  "runCompletati": 363,
+  "dipartimentoCorrente": "Informatica (Sapienza)",
+  "runCompletati": 364,
   "config": {
     "maxTentativiLingua": 2,
     "sogliaAvanzamentoDipartimento": 0.85,
     "_nota": "Una meta lingua dopo maxTentativiLingua ricerche infruttuose va in linguaNonTrovabile. Un dipartimento avanza se pendingScadenze e pendingLingua sono vuoti, OPPURE se le restanti pendingLingua sono tutte in linguaNonTrovabile e completate/totale >= sogliaAvanzamentoDipartimento."
   },
   "prossimiBatch": [
-    {
-      "id": "scienze statistiche (sapienza)-batch-followup-2",
-      "priorita": 6,
-      "dipartimento": "Scienze Statistiche (Sapienza)",
-      "descrizione": "Scienze Statistiche (Sapienza) - follow-up pending",
-      "tipo": "scadenze+lingua",
-      "mete": [
-        "D  ERFURT05",
-        "D  SIEGEN01",
-        "PL OPOLE01",
-        "TR ISTANBU10",
-        "TR ISTANBU06",
-        "TR ISTANBU04"
-      ]
-    },
     {
       "id": "informatica (sapienza)-batch-followup-1",
       "priorita": 6,
@@ -1149,40 +1134,26 @@
     },
     "Scienze Statistiche (Sapienza)": {
       "fileJs": "js/atenei/sapienza/dati-mete-scienze-statistiche.js",
-      "stato": "in_corso",
+      "stato": "completo",
       "totale": 38,
-      "completate": 21,
-      "pendingScadenze": [
-        "PL OPOLE01",
-        "TR ISTANBU10"
-      ],
-      "pendingLingua": [
-        "D  ERFURT05",
-        "D  SIEGEN01",
-        "PL OPOLE01",
-        "TR ISTANBU10",
-        "TR ISTANBU06",
-        "TR ISTANBU04"
-      ],
+      "completate": 27,
+      "pendingScadenze": [],
+      "pendingLingua": [],
       "tentativiLingua": {
         "A  KLAGENF01": 2,
         "D  TRIER01": 2,
         "BG SOFIA03": 2,
         "F  ANTONY03": 2,
         "D  ESSEN04": 2,
-        "D  ERFURT05": 1,
-        "D  SIEGEN01": 1,
-        "PL OPOLE01": 1,
-        "TR ISTANBU10": 1,
-        "TR ISTANBU06": 1,
-        "TR ISTANBU04": 1
+        "TR ISTANBU06": 2
       },
       "linguaNonTrovabile": [
         "A  KLAGENF01",
         "D  TRIER01",
         "BG SOFIA03",
         "F  ANTONY03",
-        "D  ESSEN04"
+        "D  ESSEN04",
+        "TR ISTANBU06"
       ],
       "ateneo": "Sapienza Roma"
     },
@@ -1190,18 +1161,13 @@
       "fileJs": "js/atenei/sapienza/dati-mete-informatica.js",
       "stato": "in_corso",
       "totale": 50,
-      "completate": 34,
+      "completate": 38,
       "pendingScadenze": [
         "A  WELS01",
         "BG VELIKO01",
-        "BG VARNA04",
         "EE TALLINN05",
         "F  BICETRE02",
-        "D  FREISIN01",
         "D  KOLN04",
-        "G  IOANNIN01",
-        "IRLSETU01",
-        "LV RIGA01",
         "PL RZESZOW02",
         "PL LODZ02",
         "RO TIMISOA07"
@@ -1212,14 +1178,10 @@
         "BG VARNA04",
         "EE TALLINN05",
         "F  BICETRE02",
-        "D  SIEGEN01",
         "D  FREISIN01",
         "D  KOLN04",
-        "G  IOANNIN01",
-        "IRLSETU01",
         "PL RZESZOW02",
-        "PL LODZ02",
-        "RO TIMISOA07"
+        "PL LODZ02"
       ],
       "tentativiLingua": {
         "G  PATRA01": 2,
@@ -1408,7 +1370,7 @@
       "fileJs": "js/atenei/sapienza/dati-mete-ingegneria-civile.js",
       "stato": "in_corso",
       "totale": 128,
-      "completate": 86,
+      "completate": 87,
       "pendingScadenze": [
         "A  WIEN03",
         "BG VARNA05",
@@ -1456,7 +1418,6 @@
         "E  MADRID02",
         "S  TROLLHA01",
         "TR ISTANBU49",
-        "TR ISTANBU04",
         "HU GODOLLO01"
       ],
       "tentativiLingua": {
@@ -1507,7 +1468,7 @@
       "fileJs": "js/atenei/sapienza/dati-mete-scienze-mfn.js",
       "stato": "in_corso",
       "totale": 254,
-      "completate": 176,
+      "completate": 179,
       "pendingScadenze": [
         "A  LINZ01",
         "BG PLOVDIV04",
@@ -1554,7 +1515,6 @@
         "D  MUNCHEN02",
         "D  MAINZ01",
         "D  ESSEN04",
-        "D  SIEGEN01",
         "D  MARBURG01",
         "D  KARLSRU01",
         "D  ULM01",
@@ -1656,7 +1616,7 @@
       "fileJs": "js/atenei/sapienza/dati-mete-lettere-filosofia.js",
       "stato": "in_corso",
       "totale": 424,
-      "completate": 324,
+      "completate": 326,
       "pendingScadenze": [
         "BG SOFIA06",
         "EE TALLINN05",
@@ -1697,7 +1657,6 @@
         "E  ELCHE01",
         "E  BARCELO33",
         "E  BURGOS20",
-        "TR ISTANBU10",
         "TR DENIZLI01",
         "TR IZMIR09",
         "TR ORDU01",
@@ -1723,7 +1682,6 @@
         "F  MAYOTTE01",
         "F  CLERMON02",
         "D  WUPPERT01",
-        "D  SIEGEN01",
         "D  BONN01",
         "D  FRANKFU08",
         "D  HALLE01",
@@ -1761,7 +1719,6 @@
         "E  ELCHE01",
         "E  BARCELO33",
         "E  BURGOS20",
-        "TR ISTANBU10",
         "TR DENIZLI01",
         "TR IZMIR09",
         "TR BALIKES02",
@@ -4078,6 +4035,12 @@
       "data": "2026-12-09",
       "mete": 8,
       "note": "Scienze Statistiche (Sapienza) scienze statistiche (sapienza)-batch-followup-1: merge automatico via applica-batch.mjs (+7 blocchi propagati ad altri dipartimenti)."
+    },
+    {
+      "batch": 364,
+      "data": "2026-12-09",
+      "mete": 6,
+      "note": "Scienze Statistiche (Sapienza) scienze statistiche (sapienza)-batch-followup-2: merge automatico via applica-batch.mjs (+10 blocchi propagati ad altri dipartimenti)."
     }
   ],
   "storicoBatch": [

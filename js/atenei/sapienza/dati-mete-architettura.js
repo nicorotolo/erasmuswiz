@@ -2853,6 +2853,8 @@ var METE = [
       ],
     linkSito: "https://msgsu.edu.tr/",
 
+    linkCatalogo: "https://msgsuedutr-my.sharepoint.com/%3Ax%3A/g/personal/ebru_bogenc_sasa_msgsu_edu_tr/IQBiDsooNVGJTK8JCpE0pE8dAZP6ltTdeZtoPKJc4lp4YqE?e=JrRLU0",
+    notaDisponibilita: "Verificare la lista dei corsi con il coordinatore dipartimentale prima di predisporre l'OLA.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Ulteriore accordo distinto con lo stesso ateneo (promotore Romeo Di Pietro). || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
@@ -2882,6 +2884,7 @@ var METE = [
 
     linkCatalogo: "https://global.itu.edu.tr/students/international-programs/global-exchange-students",
 
+    notaDisponibilita: "Gli studenti Erasmus devono scegliere corsi in inglese; i codici dei corsi in inglese terminano con “E”.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Disponibile anche per PhD/Specializzandi. || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
@@ -2910,6 +2913,8 @@ var METE = [
       ],
     linkSito: "https://msgsu.edu.tr/",
 
+    linkCatalogo: "https://msgsuedutr-my.sharepoint.com/%3Ax%3A/g/personal/ebru_bogenc_sasa_msgsu_edu_tr/IQBiDsooNVGJTK8JCpE0pE8dAZP6ltTdeZtoPKJc4lp4YqE?e=JrRLU0",
+    notaDisponibilita: "Verificare la lista dei corsi con il coordinatore dipartimentale prima di predisporre l'OLA.",
     notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). Disponibile anche per PhD/Specializzandi. Ulteriore accordo distinto con lo stesso ateneo (promotore Loredana Di Lucchio). || Lingua: CEFR non pubblicato ufficialmente"
   },
   {

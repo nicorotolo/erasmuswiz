@@ -3084,7 +3084,9 @@ var METE = [
     posti: [
       { numero: 2, mesi: 5, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B1", condizione: "per studenti exchange incoming" }
+      ], fonte: "https://erasmus.itu.edu.tr/incoming-student-staff/ka131-program-countries/student-mobility-for-studies/application-procedure", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Nomination Deadlines: Fall Semester / Full Year", periodo: "01 May" },
@@ -3095,6 +3097,7 @@ var METE = [
     linkSito: "https://www.itu.edu.tr/",
     linkCatalogo: "https://global.itu.edu.tr/students/international-programs/global-exchange-students",
 
+    notaDisponibilita: "Gli studenti Erasmus devono scegliere corsi in inglese; i codici dei corsi in inglese terminano con “E”.",
     notePratiche: "Posti dell'accordo: 2. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA69339."
   },
   {

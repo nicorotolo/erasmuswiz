@@ -2502,7 +2502,10 @@ var METE = [
       { numero: 2, mesi: 6, livello: "L", note: "" },
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Tedesco", livello: "B2", condizione: "per la maggior parte dei programmi" },
+        { lingua: "Inglese", livello: "B2", condizione: "per la maggior parte dei programmi" }
+      ], fonte: "https://www.uni-siegen.de/incoming/exchange/program/downloads/dokumente/application_guide_%28english%29.pdf", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Nomination (semestre invernale)", periodo: "entro 15 aprile" },
@@ -2877,7 +2880,10 @@ var METE = [
       { numero: 2, mesi: 6, livello: "L", note: "" },
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Tedesco", livello: "B2", condizione: "per la maggior parte dei programmi" },
+        { lingua: "Inglese", livello: "B2", condizione: "per la maggior parte dei programmi" }
+      ], fonte: "https://www.uni-siegen.de/incoming/exchange/program/downloads/dokumente/application_guide_%28english%29.pdf", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Nomination (semestre invernale)", periodo: "entro 15 aprile" },
@@ -3003,7 +3009,10 @@ var METE = [
       { numero: 2, mesi: 6, livello: "L", note: "" },
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Tedesco", livello: "B2", condizione: "per la maggior parte dei programmi" },
+        { lingua: "Inglese", livello: "B2", condizione: "per la maggior parte dei programmi" }
+      ], fonte: "https://www.uni-siegen.de/incoming/exchange/program/downloads/dokumente/application_guide_%28english%29.pdf", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Nomination (semestre invernale)", periodo: "entro 15 aprile" },

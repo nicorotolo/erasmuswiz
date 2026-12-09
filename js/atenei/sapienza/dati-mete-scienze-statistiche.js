@@ -605,7 +605,10 @@ var METE = [
       { numero: 3, mesi: 5, livello: "L", note: "" },
       { numero: 3, mesi: 5, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Tedesco", livello: "B1", condizione: "per corsi in tedesco" },
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" }
+      ], fonte: "https://www.uni-erfurt.de/fileadmin/Hauptseiten/International/Incoming/Factsheets_Austauschstudium/FACTSHEET_Exchange_Studies_WS26.pdf", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Nominierung Wintersemester", periodo: "01.06.2026" },
@@ -656,7 +659,10 @@ var METE = [
       { numero: 2, mesi: 6, livello: "L", note: "" },
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Tedesco", livello: "B2", condizione: "per la maggior parte dei programmi" },
+        { lingua: "Inglese", livello: "B2", condizione: "per la maggior parte dei programmi" }
+      ], fonte: "https://www.uni-siegen.de/incoming/exchange/program/downloads/dokumente/application_guide_%28english%29.pdf", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Nomination (semestre invernale)", periodo: "entro 15 aprile" },
@@ -761,10 +767,17 @@ var METE = [
       { numero: 1, mesi: 5, livello: "L", note: "" },
       { numero: 1, mesi: 5, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B1", condizione: "salvo madrelingua inglesi e studenti dei dipartimenti di lingua inglese" }
+      ], fonte: "https://erasmusplus.uni.opole.pl/before-arrival/", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 15 maggio" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 ottobre" }
+      ],
     linkSito: "https://uni.opole.pl/",
+    linkCatalogo: "https://usosweb.uni.opole.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&cp_cdydsDisplayLevel=2&cp_showDescriptions=0&cp_showGroupsColumn=0&f_tylkoWRejestracji=0&grupaKod=0000-DWZ&jed_org_kod=00000000&kierujNaPlanyGrupy=0&method=faculty_groups",
+    notaDisponibilita: "L'offerta corsi è nel sistema USOS; l'ateneo avverte che l'elenco può cambiare e alcuni corsi potrebbero non essere disponibili.",
     notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68336."
   },
   {
@@ -780,10 +793,17 @@ var METE = [
       { numero: 2, mesi: 5, livello: "L", note: "" },
       { numero: 2, mesi: 5, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B1", condizione: "salvo madrelingua inglesi e studenti dei dipartimenti di lingua inglese" }
+      ], fonte: "https://erasmusplus.uni.opole.pl/before-arrival/", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 15 maggio" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 ottobre" }
+      ],
     linkSito: "https://uni.opole.pl/",
+    linkCatalogo: "https://usosweb.uni.opole.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&cp_cdydsDisplayLevel=2&cp_showDescriptions=0&cp_showGroupsColumn=0&f_tylkoWRejestracji=0&grupaKod=0000-DWZ&jed_org_kod=00000000&kierujNaPlanyGrupy=0&method=faculty_groups",
+    notaDisponibilita: "L'offerta corsi è nel sistema USOS; l'ateneo avverte che l'elenco può cambiare e alcuni corsi potrebbero non essere disponibili.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68337."
   },
   {
@@ -901,9 +921,16 @@ var METE = [
     posti: [
       { numero: 1, mesi: 6, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "certificato linguistico richiesto per l'application incoming" }
+      ], fonte: "https://erasmusoffice.ticaret.edu.tr/erasmus-2/how-to-apply/", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 1 luglio" },
+        { cosa: "Application (autunno)", periodo: "entro 15 luglio" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "http://www.iticu.edu.tr/english/eng_index.htm",
     notePratiche: "Posti dell'accordo: 1. Accordo ERA68365."
   },
@@ -956,7 +983,9 @@ var METE = [
         { cosa: "Application SPRING", periodo: "1 December" }
       ],
     linkSito: "https://msgsu.edu.tr/",
-    notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68364."
+    linkCatalogo: "https://msgsuedutr-my.sharepoint.com/%3Ax%3A/g/personal/ebru_bogenc_sasa_msgsu_edu_tr/IQBiDsooNVGJTK8JCpE0pE8dAZP6ltTdeZtoPKJc4lp4YqE?e=JrRLU0",
+    notaDisponibilita: "Verificare la lista dei corsi con il coordinatore dipartimentale prima di predisporre l'OLA.",
+    notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68364. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-stat-istanbu-3",
@@ -970,7 +999,9 @@ var METE = [
     posti: [
       { numero: 3, mesi: 5, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B1", condizione: "per studenti exchange incoming" }
+      ], fonte: "https://erasmus.itu.edu.tr/incoming-student-staff/ka131-program-countries/student-mobility-for-studies/application-procedure", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Nomination Deadlines: Fall Semester / Full Year", periodo: "01 May" },
@@ -981,6 +1012,7 @@ var METE = [
     linkSito: "https://www.itu.edu.tr/",
     linkCatalogo: "https://global.itu.edu.tr/students/international-programs/global-exchange-students",
 
+    notaDisponibilita: "Gli studenti Erasmus devono scegliere corsi in inglese; i codici dei corsi in inglese terminano con “E”.",
     notePratiche: "Posti dell'accordo: 3. Accordo ERA68363."
   }
 ];
