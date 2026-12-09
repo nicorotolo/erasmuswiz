@@ -1416,13 +1416,18 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "1 febbraio - 1 aprile" },
+        { cosa: "Application (autunno, studenti EEA)", periodo: "entro 15 maggio" },
+        { cosa: "Nomination (primavera)", periodo: "1 luglio - 1 settembre" },
+        { cosa: "Application (primavera, studenti EEA)", periodo: "entro 15 ottobre" }
+      ],
     linkSito: "http://www.utwente.nl",
     linkCatalogo: "https://www.utwente.nl/en/education/exchange-students/programmes/",
 
     notaDisponibilita: "È possibile scegliere al massimo un modulo presso una facoltà diversa da quella dello scambio.",
 
-    notePratiche: "Posti dell'accordo: 2. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA69288."
+    notePratiche: "Posti dell'accordo: 2. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA69288. || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
     id: "sap-ing-ensched-2",
@@ -1438,13 +1443,18 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "1 febbraio - 1 aprile" },
+        { cosa: "Application (autunno, studenti EEA)", periodo: "entro 15 maggio" },
+        { cosa: "Nomination (primavera)", periodo: "1 luglio - 1 settembre" },
+        { cosa: "Application (primavera, studenti EEA)", periodo: "entro 15 ottobre" }
+      ],
     linkSito: "http://www.utwente.nl",
     linkCatalogo: "https://www.utwente.nl/en/education/exchange-students/programmes/",
 
     notaDisponibilita: "È possibile scegliere al massimo un modulo presso una facoltà diversa da quella dello scambio.",
 
-    notePratiche: "Posti dell'accordo: 1. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA69291."
+    notePratiche: "Posti dell'accordo: 1. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA69291. || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
     id: "sap-ing-ensched-3",
@@ -1460,13 +1470,18 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "1 febbraio - 1 aprile" },
+        { cosa: "Application (autunno, studenti EEA)", periodo: "entro 15 maggio" },
+        { cosa: "Nomination (primavera)", periodo: "1 luglio - 1 settembre" },
+        { cosa: "Application (primavera, studenti EEA)", periodo: "entro 15 ottobre" }
+      ],
     linkSito: "http://www.utwente.nl",
     linkCatalogo: "https://www.utwente.nl/en/education/exchange-students/programmes/",
 
     notaDisponibilita: "È possibile scegliere al massimo un modulo presso una facoltà diversa da quella dello scambio.",
 
-    notePratiche: "Posti dell'accordo: 1. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA69290."
+    notePratiche: "Posti dell'accordo: 1. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA69290. || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
     id: "sap-ing-opole",

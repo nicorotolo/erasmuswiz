@@ -417,13 +417,19 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 10 agosto" },
+        { cosa: "Application (autunno)", periodo: "entro 10 settembre" },
+        { cosa: "Nomination (primavera)", periodo: "entro 10 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "https://www.ucv.ro/",
     linkCatalogo: "http://www.ucv.ro/international/programe/programe_europene/studenti_incoming.php",
 
     nonTrovabile: { requisitoLingua: { origine: "pipeline V1", nota: "cercato senza esito, fonte e data non registrate" } },
 
-    notePratiche: "Posti dell'accordo: 1. Accordo ERA69674. || Lingua: CEFR non trovato dopo ricerca approfondita"
+    notaDisponibilita: "Richiesta la nomination dell'università di provenienza per lo scambio Erasmus con UCV.",
+    notePratiche: "Posti dell'accordo: 1. Accordo ERA69674. || Lingua: CEFR non trovato dopo ricerca approfondita || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
     id: "sap-polat-bucures-4",
@@ -507,7 +513,8 @@ var METE = [
 
     nonTrovabile: { requisitoLingua: { origine: "pipeline V1", nota: "cercato senza esito, fonte e data non registrate" } },
 
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA69675. || Lingua: CEFR non trovato dopo ricerca approfondita"
+    notaDisponibilita: "Alloggio universitario estremamente limitato; non è assegnato automaticamente agli studenti Erasmus+.",
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA69675. || Lingua: CEFR non trovato dopo ricerca approfondita || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
     id: "sap-polat-madrid",

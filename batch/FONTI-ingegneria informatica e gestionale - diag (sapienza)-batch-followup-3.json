@@ -1,0 +1,28 @@
+{
+  "NL ENSCHED01": {
+    "scadenzeOspitante": {
+      "url": "https://www.utwente.nl/en/education/electives/exchange/courses/courses-application-deadlines/",
+      "citazione": "For EEA nationality: nomination 1 February - 1 April / 1 July - 1 September; application deadline 15 May / 15 October for September / February intake.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "RO CRAIOVA01": {
+    "scadenzeOspitante": {
+      "url": "https://www.ucv.ro/international/programe/programe_europene/studenti_incoming.php",
+      "citazione": "Nomination deadlines: 10th August for first semester/full year; 10th November for second semester. Application deadlines: 10th September for first semester/full year; 30th November for second semester.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.ucv.ro/international/programe/programe_europene/studenti_incoming.php",
+      "citazione": "You must be nominated by your home institution for the Erasmus exchange with the UCV.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "SK BRATISL02": {
+    "notaDisponibilita": {
+      "url": "https://www.fm.uniba.sk/en/international-relations/erasmus/erasmus-study-incoming-students/accommodation/",
+      "citazione": "Accommodation capacity at Comenius University dormitories will be extremely limited. Accommodation is not automatically provided to Erasmus+ students.",
+      "verificataIl": "2026-12-09"
+    }
+  }
+}

@@ -1028,13 +1028,18 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "1 febbraio - 1 aprile" },
+        { cosa: "Application (autunno, studenti EEA)", periodo: "entro 15 maggio" },
+        { cosa: "Nomination (primavera)", periodo: "1 luglio - 1 settembre" },
+        { cosa: "Application (primavera, studenti EEA)", periodo: "entro 15 ottobre" }
+      ],
     linkSito: "http://www.utwente.nl",
     linkCatalogo: "https://www.utwente.nl/en/education/exchange-students/programmes/",
 
     notaDisponibilita: "È possibile scegliere al massimo un modulo presso una facoltà diversa da quella dello scambio.",
 
-    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68308."
+    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68308. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-diag-warszaw",
@@ -1106,11 +1111,17 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 10 agosto" },
+        { cosa: "Application (autunno)", periodo: "entro 10 settembre" },
+        { cosa: "Nomination (primavera)", periodo: "entro 10 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "https://www.ucv.ro/",
     linkCatalogo: "http://www.ucv.ro/international/programe/programe_europene/studenti_incoming.php",
 
-    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68350."
+    notaDisponibilita: "Richiesta la nomination dell'università di provenienza per lo scambio Erasmus con UCV.",
+    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68350. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-diag-bucures",
@@ -1157,11 +1168,17 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 10 agosto" },
+        { cosa: "Application (autunno)", periodo: "entro 10 settembre" },
+        { cosa: "Nomination (primavera)", periodo: "entro 10 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "https://www.ucv.ro/",
     linkCatalogo: "http://www.ucv.ro/international/programe/programe_europene/studenti_incoming.php",
 
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68349."
+    notaDisponibilita: "Richiesta la nomination dell'università di provenienza per lo scambio Erasmus con UCV.",
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68349. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-diag-craiova-3",
@@ -1178,11 +1195,17 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 10 agosto" },
+        { cosa: "Application (autunno)", periodo: "entro 10 settembre" },
+        { cosa: "Nomination (primavera)", periodo: "entro 10 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "https://www.ucv.ro/",
     linkCatalogo: "http://www.ucv.ro/international/programe/programe_europene/studenti_incoming.php",
 
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68351."
+    notaDisponibilita: "Richiesta la nomination dell'università di provenienza per lo scambio Erasmus con UCV.",
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68351. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-diag-targu-2",
@@ -1265,7 +1288,8 @@ var METE = [
     linkSito: "http://www..uniba.sk",
     linkCatalogo: "https://uniba.sk/en/international-relations/eninternational-relationserasmus/incoming-students/",
 
-    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68357."
+    notaDisponibilita: "Alloggio universitario estremamente limitato; non è assegnato automaticamente agli studenti Erasmus+.",
+    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68357. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-diag-malaga",

@@ -4,26 +4,13 @@
   "note": "File di stato per la mappatura automatica delle mete Erasmus. Aggiornato da ogni run della GitHub Action. NON modificare manualmente salvo emergenze.",
   "universitaCorrente": "Sapienza Roma",
   "dipartimentoCorrente": "Informatica (Sapienza)",
-  "runCompletati": 369,
+  "runCompletati": 370,
   "config": {
     "maxTentativiLingua": 2,
     "sogliaAvanzamentoDipartimento": 0.85,
     "_nota": "Una meta lingua dopo maxTentativiLingua ricerche infruttuose va in linguaNonTrovabile. Un dipartimento avanza se pendingScadenze e pendingLingua sono vuoti, OPPURE se le restanti pendingLingua sono tutte in linguaNonTrovabile e completate/totale >= sogliaAvanzamentoDipartimento."
   },
   "prossimiBatch": [
-    {
-      "id": "ingegneria informatica e gestionale - diag (sapienza)-batch-followup-3",
-      "priorita": 6,
-      "dipartimento": "Ingegneria informatica e gestionale - DIAG (Sapienza)",
-      "descrizione": "Ingegneria informatica e gestionale - DIAG (Sapienza) - follow-up pending",
-      "tipo": "scadenze+lingua",
-      "mete": [
-        "G  IOANNIN01",
-        "NL ENSCHED01",
-        "RO CRAIOVA01",
-        "SK BRATISL02"
-      ]
-    },
     {
       "id": "ingegneria informatica e gestionale - diag (sapienza)-batch-followup-4",
       "priorita": 6,
@@ -1044,16 +1031,11 @@
       "completate": 16,
       "pendingScadenze": [
         "F  BREST29",
-        "D  NURNBER02",
         "D  CLAUSTH01",
         "PL WARSZAW41",
         "PL WROCLAW03",
-        "MK SKOPJE15",
         "CZ HRADEC01",
-        "RO CRAIOVA01",
-        "E  MURCIA04",
-        "TR CANAKKA01",
-        "TR ERZURUM01"
+        "TR CANAKKA01"
       ],
       "pendingLingua": [],
       "tentativiLingua": {
@@ -1149,15 +1131,10 @@
       "pendingScadenze": [
         "D  KARLSRU01",
         "D  PADERBO01",
-        "NL ENSCHED01",
-        "RO CRAIOVA01",
         "TR KOCAELI02",
         "TR CANAKKA01"
       ],
       "pendingLingua": [
-        "NL ENSCHED01",
-        "RO CRAIOVA01",
-        "SK BRATISL02",
         "S  OREBRO01",
         "TR KOCAELI02",
         "TR CANAKKA01"
@@ -1169,10 +1146,9 @@
         "D  ST-AUGU02": 2,
         "D  KARLSRU01": 2,
         "D  PADERBO01": 2,
-        "G  IOANNIN01": 1,
-        "NL ENSCHED01": 1,
-        "RO CRAIOVA01": 1,
-        "SK BRATISL02": 1,
+        "NL ENSCHED01": 2,
+        "RO CRAIOVA01": 2,
+        "SK BRATISL02": 2,
         "S  OREBRO01": 1,
         "TR KOCAELI02": 1,
         "TR CANAKKA01": 1
@@ -1183,7 +1159,10 @@
         "D  LUBECK01",
         "D  ST-AUGU02",
         "D  KARLSRU01",
-        "D  PADERBO01"
+        "D  PADERBO01",
+        "NL ENSCHED01",
+        "RO CRAIOVA01",
+        "SK BRATISL02"
       ],
       "ateneo": "Sapienza Roma"
     },
@@ -1298,7 +1277,6 @@
         "LT VILNIUS02",
         "NL EINDHOV17",
         "NL DELFT01",
-        "NL ENSCHED01",
         "PL OPOLE02",
         "PL GLIWICE01",
         "PL WROCLAW02",
@@ -3984,6 +3962,12 @@
       "data": "2026-12-09",
       "mete": 8,
       "note": "Ingegneria informatica e gestionale - DIAG (Sapienza) ingegneria informatica e gestionale - diag (sapienza)-batch-followup-2: merge automatico via applica-batch.mjs."
+    },
+    {
+      "batch": 370,
+      "data": "2026-12-09",
+      "mete": 4,
+      "note": "Ingegneria informatica e gestionale - DIAG (Sapienza) ingegneria informatica e gestionale - diag (sapienza)-batch-followup-3: merge automatico via applica-batch.mjs (+7 blocchi propagati ad altri dipartimenti)."
     }
   ],
   "storicoBatch": [

@@ -7239,7 +7239,8 @@ var METE = [
     linkSito: "http://www..uniba.sk",
     linkCatalogo: "https://uniba.sk/en/international-relations/eninternational-relationserasmus/incoming-students/",
 
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA71242."
+    notaDisponibilita: "Alloggio universitario estremamente limitato; non è assegnato automaticamente agli studenti Erasmus+.",
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA71242. || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
     id: "sap-lett-trnava",
@@ -7286,7 +7287,8 @@ var METE = [
     linkSito: "http://www..uniba.sk",
     linkCatalogo: "https://uniba.sk/en/international-relations/eninternational-relationserasmus/incoming-students/",
 
-    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA71023."
+    notaDisponibilita: "Alloggio universitario estremamente limitato; non è assegnato automaticamente agli studenti Erasmus+.",
+    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA71023. || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
     id: "sap-lett-ljublja",
