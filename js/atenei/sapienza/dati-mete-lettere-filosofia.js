@@ -840,10 +840,24 @@ var METE = [
     posti: [
       { numero: 6, mesi: 5, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "Bachelor e Master, lingua di insegnamento" },
+        { lingua: "Russo", livello: "B2", condizione: "Bachelor e Master, se lingua di insegnamento" },
+        { lingua: "Estone", livello: "B2", condizione: "Bachelor e Master, se lingua di insegnamento" },
+        { lingua: "Inglese", livello: "C1", condizione: "PhD, lingua di insegnamento" },
+        { lingua: "Russo", livello: "C1", condizione: "PhD, se lingua di insegnamento" },
+        { lingua: "Estone", livello: "C1", condizione: "PhD, se lingua di insegnamento" }
+      ], fonte: "https://www.tlu.ee/en/long-term-mobility-2-12-months", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 15 maggio" },
+        { cosa: "Application (autunno)", periodo: "entro 1 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 ottobre" },
+        { cosa: "Application (primavera)", periodo: "entro 1 novembre" }
+      ],
     linkSito: "http://www.tlu.ee/en/university",
+    linkCatalogo: "https://www.tlu.ee/en/long-term-mobility-2-12-months",
+    notaDisponibilita: "Almeno il 50% dei corsi deve appartenere all'unità accademica TLU prevista dall'accordo; sono selezionabili solo i corsi nelle liste dedicate agli exchange students.",
     notePratiche: "Posti dell'accordo: 6. Accordo ERA70956."
   },
   {
@@ -858,10 +872,24 @@ var METE = [
     posti: [
       { numero: 4, mesi: 5, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "Bachelor e Master, lingua di insegnamento" },
+        { lingua: "Russo", livello: "B2", condizione: "Bachelor e Master, se lingua di insegnamento" },
+        { lingua: "Estone", livello: "B2", condizione: "Bachelor e Master, se lingua di insegnamento" },
+        { lingua: "Inglese", livello: "C1", condizione: "PhD, lingua di insegnamento" },
+        { lingua: "Russo", livello: "C1", condizione: "PhD, se lingua di insegnamento" },
+        { lingua: "Estone", livello: "C1", condizione: "PhD, se lingua di insegnamento" }
+      ], fonte: "https://www.tlu.ee/en/long-term-mobility-2-12-months", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 15 maggio" },
+        { cosa: "Application (autunno)", periodo: "entro 1 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 ottobre" },
+        { cosa: "Application (primavera)", periodo: "entro 1 novembre" }
+      ],
     linkSito: "http://www.tlu.ee/en/university",
+    linkCatalogo: "https://www.tlu.ee/en/long-term-mobility-2-12-months",
+    notaDisponibilita: "Almeno il 50% dei corsi deve appartenere all'unità accademica TLU prevista dall'accordo; sono selezionabili solo i corsi nelle liste dedicate agli exchange students.",
     notePratiche: "Posti dell'accordo: 4. Accordo ERA70957."
   },
   {

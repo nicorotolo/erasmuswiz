@@ -1,0 +1,82 @@
+{
+  "A  WELS01": {
+    "requisitoLingua": {
+      "url": "https://fh-ooe.at/en/international/exchange-students/incomings",
+      "citazione": "Exchange students are expected to have a B2 level of English in order to participate in courses taught in English.",
+      "verificataIl": "2026-12-09"
+    },
+    "scadenzeOspitante": {
+      "url": "https://fh-ooe.at/en/international/exchange-students/incomings",
+      "citazione": "Winter Semester ... 1 June; Summer Semester ... 15 November. Students must be officially nominated ... at the latest 2 weeks before above application deadlines.",
+      "verificataIl": "2026-12-09"
+    },
+    "linkCatalogo": {
+      "url": "https://fh-ooe.at/en/international/exchange-students/incomings",
+      "citazione": "The course catalogues can be found in the download section.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://fh-ooe.at/en/international/exchange-students/incomings",
+      "citazione": "Exchange students can generally only take courses at one campus.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "BG VELIKO01": {
+    "requisitoLingua": {
+      "url": "https://www.uni-vt.bg/eng/pages/?page=307",
+      "citazione": "Language(s) of Instruction ... English – B2.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "EE TALLINN05": {
+    "requisitoLingua": {
+      "url": "https://www.tlu.ee/en/long-term-mobility-2-12-months",
+      "citazione": "Bachelor and Master level students - language skills have to correspond to level B2 (minimum). PhD level students - language skills have to correspond to level C1 (minimum).",
+      "verificataIl": "2026-12-09"
+    },
+    "scadenzeOspitante": {
+      "url": "https://www.tlu.ee/en/long-term-mobility-2-12-months",
+      "citazione": "Nomination ... by 15 May ... Autumn ... and by 15 October ... Spring. The deadlines for submitting your online application ... June 1 ... Autumn ... November 1 ... Spring.",
+      "verificataIl": "2026-12-09"
+    },
+    "linkCatalogo": {
+      "url": "https://www.tlu.ee/en/long-term-mobility-2-12-months",
+      "citazione": "Course Catalogue for Exchange Students ... Exchange students can only choose from among the courses that are offered in these lists.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.tlu.ee/en/long-term-mobility-2-12-months",
+      "citazione": "At least 50% of the courses must be courses offered by your TLU home academic unit.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "F  BICETRE02": {
+    "requisitoLingua": {
+      "url": "https://support.epita.fr/hc/fr/articles/25276391407772-Incoming-Exchange-Students",
+      "citazione": "Applicants must demonstrate a minimum B2 level in English.",
+      "verificataIl": "2026-12-09"
+    },
+    "scadenzeOspitante": {
+      "url": "https://support.epita.fr/hc/fr/articles/25276391407772-Incoming-Exchange-Students",
+      "citazione": "Fall: Nomination deadline May 15th; Application deadline May 30th. Spring: Nomination deadline October 15th; Application deadline October 31st.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://support.epita.fr/hc/fr/articles/25276391407772-Incoming-Exchange-Students",
+      "citazione": "Students are not allowed to mix courses from different levels or options ... Exchange students must have a strong background in IT, mathematics, and algorithms.",
+      "verificataIl": "2026-12-09"
+    }
+  },
+  "F  NOISY02": {
+    "linkCatalogo": {
+      "url": "https://www.esiee.fr/fileadmin/user_upload/Fichiers/international/exchange-students/esiee-paris-fact-sheet-2026-2027.pdf",
+      "citazione": "Course Catalogue: Courses taught in English language ... www.esiee.fr/en/international/exchange-students.",
+      "verificataIl": "2026-12-09"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.esiee.fr/en/international/exchange-students",
+      "citazione": "Prior to your registration, you must be nominated as an ESIEE exchange partner by your home university.",
+      "verificataIl": "2026-12-09"
+    }
+  }
+}

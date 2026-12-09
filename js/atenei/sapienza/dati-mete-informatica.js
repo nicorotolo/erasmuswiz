@@ -52,10 +52,19 @@ var METE = [
       { numero: 2, mesi: 6, livello: "L", note: "" },
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" }
+      ], fonte: "https://fh-ooe.at/en/international/exchange-students/incomings", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "almeno 2 settimane prima del 1 giugno" },
+        { cosa: "Application (autunno)", periodo: "entro 1 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "almeno 2 settimane prima del 15 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 15 novembre" }
+      ],
     linkSito: "https://fh-ooe.at/en/campus-hagenberg",
+    linkCatalogo: "https://fh-ooe.at/en/international/exchange-students/incomings",
+    notaDisponibilita: "Gli studenti in scambio possono scegliere corsi di un solo campus, quello coperto dall'accordo con l'ateneo di origine.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68112."
   },
   {
@@ -99,7 +108,9 @@ var METE = [
       { numero: 2, mesi: 6, livello: "L", note: "" },
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" }
+      ], fonte: "https://www.uni-vt.bg/eng/pages/?page=307", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://www.uni-vt.bg/",
@@ -129,7 +140,7 @@ var METE = [
 
     notaDisponibilita: "I corsi si svolgono solo se il numero di studenti iscritti è superiore a 6.",
 
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68126."
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68126. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-inf-split",
@@ -170,10 +181,24 @@ var METE = [
       { numero: 2, mesi: 6, livello: "L", note: "" },
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "Bachelor e Master, lingua di insegnamento" },
+        { lingua: "Russo", livello: "B2", condizione: "Bachelor e Master, se lingua di insegnamento" },
+        { lingua: "Estone", livello: "B2", condizione: "Bachelor e Master, se lingua di insegnamento" },
+        { lingua: "Inglese", livello: "C1", condizione: "PhD, lingua di insegnamento" },
+        { lingua: "Russo", livello: "C1", condizione: "PhD, se lingua di insegnamento" },
+        { lingua: "Estone", livello: "C1", condizione: "PhD, se lingua di insegnamento" }
+      ], fonte: "https://www.tlu.ee/en/long-term-mobility-2-12-months", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 15 maggio" },
+        { cosa: "Application (autunno)", periodo: "entro 1 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 ottobre" },
+        { cosa: "Application (primavera)", periodo: "entro 1 novembre" }
+      ],
     linkSito: "http://www.tlu.ee/en/university",
+    linkCatalogo: "https://www.tlu.ee/en/long-term-mobility-2-12-months",
+    notaDisponibilita: "Almeno il 50% dei corsi deve appartenere all'unità accademica TLU prevista dall'accordo; sono selezionabili solo i corsi nelle liste dedicate agli exchange students.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA68231."
   },
   {
@@ -219,10 +244,18 @@ var METE = [
       { numero: 3, mesi: 6, livello: "L", note: "" },
       { numero: 3, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "requisito minimo per studenti exchange" }
+      ], fonte: "https://support.epita.fr/hc/fr/articles/25276391407772-Incoming-Exchange-Students", verificatoIl: "2026-12-09" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 15 maggio" },
+        { cosa: "Application (autunno)", periodo: "entro 30 maggio" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 ottobre" },
+        { cosa: "Application (primavera)", periodo: "entro 31 ottobre" }
+      ],
     linkSito: "http://www.epita.fr",
+    notaDisponibilita: "Non è possibile combinare corsi di livelli o opzioni diverse; è richiesto un solido background in informatica, matematica e algoritmi.",
     notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). Accordo ERA68238."
   },
   {
@@ -329,6 +362,8 @@ var METE = [
         { cosa: "Application (2° semestre)", periodo: "1-15 novembre" }
       ],
     linkSito: "http://www.esiee.fr",
+    linkCatalogo: "https://www.esiee.fr/en/international/exchange-students",
+    notaDisponibilita: "La nomina dell'università di origine è obbligatoria prima della registrazione; i programmi e i corsi disponibili vanno confermati con ESIEE Paris.",
     notePratiche: "Posti dell'accordo: 2. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68257."
   },
   {

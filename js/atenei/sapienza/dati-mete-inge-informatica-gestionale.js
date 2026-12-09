@@ -341,6 +341,8 @@ var METE = [
         { cosa: "Application (2° semestre)", periodo: "1-15 novembre" }
       ],
     linkSito: "http://www.esiee.fr",
+    linkCatalogo: "https://www.esiee.fr/en/international/exchange-students",
+    notaDisponibilita: "La nomina dell'università di origine è obbligatoria prima della registrazione; i programmi e i corsi disponibili vanno confermati con ESIEE Paris.",
     notePratiche: "Posti dell'accordo: 1. Accordo ERA68258."
   },
   {
@@ -495,6 +497,8 @@ var METE = [
         { cosa: "Application (2° semestre)", periodo: "1-15 novembre" }
       ],
     linkSito: "http://www.esiee.fr",
+    linkCatalogo: "https://www.esiee.fr/en/international/exchange-students",
+    notaDisponibilita: "La nomina dell'università di origine è obbligatoria prima della registrazione; i programmi e i corsi disponibili vanno confermati con ESIEE Paris.",
     notePratiche: "Posti dell'accordo: 2. L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA68256."
   },
   {
