@@ -1157,7 +1157,7 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://fizioterapevtika.si/",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA69438."
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA69438. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-celje",
@@ -1175,7 +1175,8 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://www.fzvce.si/",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA68482."
+    linkCatalogo: "https://www.fzvce.si/en/study-programs/nursing-1-cycle/curriculum/",
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA68482. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-valenci",
@@ -1598,7 +1599,10 @@ var METE = [
       { numero: 2, mesi: 6, livello: "L", note: "" },
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Spagnolo", livello: "B2", condizione: "per corsi in spagnolo" },
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" }
+      ], fonte: "https://www.uic.es/sites/default/files/inline-files/required_documents_bilateral-erasmus.pdf", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Nomination for clinical rotations in Medicine", periodo: "03/31" },
@@ -1609,6 +1613,8 @@ var METE = [
         { cosa: "Application for 2nd semester exchanges", periodo: "15/11" }
       ],
     linkSito: "https://www.uic.es/ca",
+    linkCatalogo: "https://www.uic.es/en/estudis-uic/medicine-and-health-sciences/bachelors-degree-physiotherapy",
+    notaDisponibilita: "La maggior parte delle materie di Fisioterapia è in spagnolo; le rotazioni cliniche dipendono da corso e materia.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA69365."
   },
   {
@@ -1623,12 +1629,15 @@ var METE = [
     posti: [
       { numero: 1, mesi: 6, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Spagnolo", livello: "B1", condizione: "lingua di insegnamento principale" }
+      ], fonte: "https://ufpcanarias.es/wp-content/uploads/2025/05/Fact-Sheet-2025-2026_V15.pdf", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Solicitud de plazas", periodo: "Del 27 de enero de 2026 al 6 de febrero de 2026" }
       ],
     linkSito: "https://www.ufpcanarias.es/",
+    notaDisponibilita: "Gli esami si svolgono in presenza.",
     notePratiche: "Posti dell'accordo: 1. Accordo ERA69374."
   },
   {
@@ -1667,10 +1676,20 @@ var METE = [
     posti: [
       { numero: 2, mesi: 5, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Spagnolo", livello: "B1", condizione: "per corsi in spagnolo; B2 consigliato" },
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" },
+        { lingua: "Spagnolo", livello: "B2", condizione: "tirocini di Fisioterapia" }
+      ], fonte: "https://cdn-omnicanal-prod.ufv.es/UFV_FACTSHEET_2026_ENGLISH_97e1a81196.pdf", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno/annuale)", periodo: "20 maggio-22 maggio 2026" },
+        { cosa: "Application (autunno/annuale)", periodo: "22 aprile-29 maggio 2026" },
+        { cosa: "Nomination (primavera)", periodo: "21 settembre-24 ottobre 2026" },
+        { cosa: "Application (primavera)", periodo: "21 settembre-30 ottobre 2026" }
+      ],
     linkSito: "http://www.ufvinternational.com/",
+    notaDisponibilita: "I corsi in inglese sono disponibili solo in alcuni ambiti e hanno posti limitati; il catalogo va richiesto a incoming@ufv.es.",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA68447."
   },
   {
@@ -1734,12 +1753,15 @@ var METE = [
     posti: [
       { numero: 2, mesi: 6, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Spagnolo", livello: "B1", condizione: "lingua di insegnamento principale" }
+      ], fonte: "https://ufpcanarias.es/wp-content/uploads/2025/05/Fact-Sheet-2025-2026_V15.pdf", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Solicitud de plazas", periodo: "Del 27 de enero de 2026 al 6 de febrero de 2026" }
       ],
     linkSito: "https://www.ufpcanarias.es/",
+    notaDisponibilita: "Gli esami si svolgono in presenza.",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA69372."
   },
   {
@@ -1779,10 +1801,19 @@ var METE = [
     posti: [
       { numero: 2, mesi: 6, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Spagnolo", livello: "B1", condizione: "mobilità studio" },
+        { lingua: "Inglese", livello: "B1", condizione: "mobilità studio" }
+      ], fonte: "https://www.ual.es/application/files/8117/5878/6998/E_ALMERIA01_factsheet_English_20250925.pdf", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 15 giugno" },
+        { cosa: "Application (autunno)", periodo: "entro 30 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "HTTP://WWW.UAL.ES",
+    linkCatalogo: "https://www.ual.es/en/internationalization/incoming-student/academic-information/asignaturasidiomas?idioma=en_GB",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA69360."
   },
   {
@@ -1821,12 +1852,15 @@ var METE = [
     posti: [
       { numero: 2, mesi: 6, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Spagnolo", livello: "B1", condizione: "lingua di insegnamento principale" }
+      ], fonte: "https://ufpcanarias.es/wp-content/uploads/2025/05/Fact-Sheet-2025-2026_V15.pdf", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Solicitud de plazas", periodo: "Del 27 de enero de 2026 al 6 de febrero de 2026" }
       ],
     linkSito: "https://www.ufpcanarias.es/",
+    notaDisponibilita: "Gli esami si svolgono in presenza.",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA69373."
   },
   {
@@ -1868,12 +1902,15 @@ var METE = [
     posti: [
       { numero: 2, mesi: 6, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Spagnolo", livello: "B1", condizione: "lingua di insegnamento principale" }
+      ], fonte: "https://ufpcanarias.es/wp-content/uploads/2025/05/Fact-Sheet-2025-2026_V15.pdf", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [
         { cosa: "Solicitud de plazas", periodo: "Del 27 de enero de 2026 al 6 de febrero de 2026" }
       ],
     linkSito: "https://www.ufpcanarias.es/",
+    notaDisponibilita: "Gli esami si svolgono in presenza.",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA69371."
   },
   {
@@ -1966,7 +2003,7 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://www.tartanga.eus/",
-    notePratiche: "Posti dell'accordo: 1. Accordo ERA69366."
+    notePratiche: "Posti dell'accordo: 1. Accordo ERA69366. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-sevilla-3",

@@ -2284,6 +2284,7 @@ var METE = [
       ],
     linkSito: "http://www.ufvinternational.com/",
 
+    notaDisponibilita: "I corsi in inglese sono disponibili solo in alcuni ambiti e hanno posti limitati; il catalogo va richiesto a incoming@ufv.es.",
     notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli)."
   },
   {

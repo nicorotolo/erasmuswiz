@@ -8809,10 +8809,19 @@ var METE = [
     posti: [
       { numero: 1, mesi: 5, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Spagnolo", livello: "B1", condizione: "mobilità studio" },
+        { lingua: "Inglese", livello: "B1", condizione: "mobilità studio" }
+      ], fonte: "https://www.ual.es/application/files/8117/5878/6998/E_ALMERIA01_factsheet_English_20250925.pdf", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro 15 giugno" },
+        { cosa: "Application (autunno)", periodo: "entro 30 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "entro 15 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "HTTP://WWW.UAL.ES",
+    linkCatalogo: "https://www.ual.es/en/internationalization/incoming-student/academic-information/asignaturasidiomas?idioma=en_GB",
     notePratiche: "Posti dell'accordo: 1. Accordo ERA71164."
   },
   {

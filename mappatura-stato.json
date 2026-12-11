@@ -4,29 +4,13 @@
   "note": "File di stato per la mappatura automatica delle mete Erasmus. Aggiornato da ogni run della GitHub Action. NON modificare manualmente salvo emergenze.",
   "universitaCorrente": "Sapienza Roma",
   "dipartimentoCorrente": "Informatica (Sapienza)",
-  "runCompletati": 373,
+  "runCompletati": 374,
   "config": {
     "maxTentativiLingua": 2,
     "sogliaAvanzamentoDipartimento": 0.85,
     "_nota": "Una meta lingua dopo maxTentativiLingua ricerche infruttuose va in linguaNonTrovabile. Un dipartimento avanza se pendingScadenze e pendingLingua sono vuoti, OPPURE se le restanti pendingLingua sono tutte in linguaNonTrovabile e completate/totale >= sogliaAvanzamentoDipartimento."
   },
   "prossimiBatch": [
-    {
-      "id": "medicina e odontoiatria - area medica (sapienza)-batch-followup-3",
-      "priorita": 6,
-      "dipartimento": "Medicina e Odontoiatria - Area medica (Sapienza)",
-      "descrizione": "Medicina e Odontoiatria - Area medica (Sapienza) - follow-up pending",
-      "tipo": "scadenze+lingua",
-      "mete": [
-        "SI MEDVOD01",
-        "SI CELJE08",
-        "E  BARCELO24",
-        "E  LAS-PAL43",
-        "E  MADRID28",
-        "E  ALMERIA01",
-        "E  BILBAO26"
-      ]
-    },
     {
       "id": "medicina e odontoiatria - area medica (sapienza)-batch-followup-4",
       "priorita": 6,
@@ -552,6 +536,18 @@
         "PL SZCZECI05",
         "P  MONTE-D02",
         "MK SKOPJE01"
+      ]
+    },
+    {
+      "id": "medicina e odontoiatria - area medica (sapienza)-batch-followup-3",
+      "priorita": 6,
+      "dipartimento": "Medicina e Odontoiatria - Area medica (Sapienza)",
+      "descrizione": "Medicina e Odontoiatria - Area medica (Sapienza) - follow-up pending",
+      "tipo": "scadenze+lingua",
+      "mete": [
+        "SI MEDVOD01",
+        "SI CELJE08",
+        "E  BILBAO26"
       ]
     }
   ],
@@ -1140,7 +1136,7 @@
       "fileJs": "js/atenei/sapienza/dati-mete-medicina-odontoiatria.js",
       "stato": "in_corso",
       "totale": 91,
-      "completate": 54,
+      "completate": 61,
       "pendingScadenze": [
         "BG PLOVDIV02",
         "F  LISIEUX01",
@@ -1151,20 +1147,11 @@
         "MK SKOPJE01",
         "SI MEDVOD01",
         "SI CELJE08",
-        "E  MADRID28",
-        "E  ALMERIA01",
         "E  BILBAO26",
         "TR ANKARA02",
         "HU PECS01"
       ],
       "pendingLingua": [
-        "SI MEDVOD01",
-        "SI CELJE08",
-        "E  BARCELO24",
-        "E  LAS-PAL43",
-        "E  MADRID28",
-        "E  ALMERIA01",
-        "E  BILBAO26",
         "CH LUGANO02",
         "TR ANKARA02",
         "HU PECS01"
@@ -1184,13 +1171,9 @@
         "P  MONTE-D02": 2,
         "P  LEIRIA01": 2,
         "MK SKOPJE01": 2,
-        "SI MEDVOD01": 1,
-        "SI CELJE08": 1,
-        "E  BARCELO24": 1,
-        "E  LAS-PAL43": 1,
-        "E  MADRID28": 1,
-        "E  ALMERIA01": 1,
-        "E  BILBAO26": 1,
+        "SI MEDVOD01": 2,
+        "SI CELJE08": 2,
+        "E  BILBAO26": 2,
         "CH LUGANO02": 1,
         "TR ANKARA02": 1,
         "HU PECS01": 1
@@ -1209,7 +1192,10 @@
         "PL LUBLIN08",
         "P  MONTE-D02",
         "P  LEIRIA01",
-        "MK SKOPJE01"
+        "MK SKOPJE01",
+        "SI MEDVOD01",
+        "SI CELJE08",
+        "E  BILBAO26"
       ],
       "ateneo": "Sapienza Roma"
     },
@@ -1314,7 +1300,7 @@
       "fileJs": "js/atenei/sapienza/dati-mete-scienze-mfn.js",
       "stato": "in_corso",
       "totale": 254,
-      "completate": 179,
+      "completate": 180,
       "pendingScadenze": [
         "A  LINZ01",
         "BG PLOVDIV04",
@@ -1338,7 +1324,6 @@
         "CZ CESKE01",
         "SK KOSICE02",
         "E  BARCELO03",
-        "E  ALMERIA01",
         "E  GIRONA02",
         "CH ZURICH07",
         "TR BURDUR01",
@@ -1380,7 +1365,6 @@
         "SK KOSICE02",
         "E  PAMPLON01",
         "E  MADRID05",
-        "E  ALMERIA01",
         "E  VALENCI02",
         "E  GIRONA02",
         "E  VIC01",
@@ -1460,7 +1444,7 @@
       "fileJs": "js/atenei/sapienza/dati-mete-lettere-filosofia.js",
       "stato": "in_corso",
       "totale": 424,
-      "completate": 328,
+      "completate": 329,
       "pendingScadenze": [
         "BG SOFIA06",
         "SF OULU01",
@@ -1493,7 +1477,6 @@
         "SI KOPER03",
         "E  BARCELO45",
         "E  LOGRONO01",
-        "E  ALMERIA01",
         "E  MADRID221",
         "E  ELCHE01",
         "E  BARCELO33",
@@ -1554,7 +1537,6 @@
         "E  PAMPLON01",
         "E  VALENCI02",
         "E  LOGRONO01",
-        "E  ALMERIA01",
         "E  MADRID221",
         "E  ELCHE01",
         "E  BARCELO33",
@@ -3935,6 +3917,12 @@
       "data": "2026-12-11",
       "mete": 8,
       "note": "Medicina e Odontoiatria - Area medica (Sapienza) medicina e odontoiatria - area medica (sapienza)-batch-followup-2: merge automatico via applica-batch.mjs."
+    },
+    {
+      "batch": 374,
+      "data": "2026-12-11",
+      "mete": 7,
+      "note": "Medicina e Odontoiatria - Area medica (Sapienza) medicina e odontoiatria - area medica (sapienza)-batch-followup-3: merge automatico via applica-batch.mjs (+3 blocchi propagati ad altri dipartimenti)."
     }
   ],
   "storicoBatch": [

@@ -1,0 +1,72 @@
+{
+  "SI CELJE08": {
+    "linkCatalogo": {
+      "url": "https://www.fzvce.si/en/study-programs/nursing-1-cycle/curriculum/",
+      "citazione": "Curriculum of the first study year lists subjects and ECTS for Nursing – 1 cycle.",
+      "verificataIl": "2026-12-11"
+    }
+  },
+  "E  BARCELO24": {
+    "requisitoLingua": {
+      "url": "https://www.uic.es/sites/default/files/inline-files/required_documents_bilateral-erasmus.pdf",
+      "citazione": "Language certificate: B2 level of Spanish and/or English is required depending on the language you will be taking classes in.",
+      "verificataIl": "2026-12-11"
+    },
+    "linkCatalogo": {
+      "url": "https://www.uic.es/sites/default/files/inline-files/d2_ficha_especifica_titulacion_de_fisioterapia_castellano_cor.pdf",
+      "citazione": "Link directo a las asignaturas ... plan-de-estudios.",
+      "verificataIl": "2026-12-11"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.uic.es/sites/default/files/inline-files/d2_ficha_especifica_titulacion_de_fisioterapia_castellano_cor.pdf",
+      "citazione": "La mayoría de las asignaturas (90%) se imparten en castellano ... Algunas estancias clínicas no estarán disponibles.",
+      "verificataIl": "2026-12-11"
+    }
+  },
+  "E  LAS-PAL43": {
+    "requisitoLingua": {
+      "url": "https://ufpcanarias.es/wp-content/uploads/2025/05/Fact-Sheet-2025-2026_V15.pdf",
+      "citazione": "The UFPC strongly recommends Spanish language skills equivalent to a B1 level at least. The language of instruction mainly used in the university is Spanish.",
+      "verificataIl": "2026-12-11"
+    },
+    "notaDisponibilita": {
+      "url": "https://ufpcanarias.es/wp-content/uploads/2025/05/Fact-Sheet-2025-2026_V15.pdf",
+      "citazione": "the examination period is on-site in every single of our calls.",
+      "verificataIl": "2026-12-11"
+    }
+  },
+  "E  MADRID28": {
+    "requisitoLingua": {
+      "url": "https://cdn-omnicanal-prod.ufv.es/UFV_FACTSHEET_2026_ENGLISH_97e1a81196.pdf",
+      "citazione": "The language of instruction is Spanish. The minimum required level is B1 ... Courses taught in English require a minimum B2 ... Internships (Physiotherapy ...): a minimum Spanish level of B2/C1 is an essential requirement.",
+      "verificataIl": "2026-12-11"
+    },
+    "scadenzeOspitante": {
+      "url": "https://cdn-omnicanal-prod.ufv.es/UFV_FACTSHEET_2026_ENGLISH_97e1a81196.pdf",
+      "citazione": "First semester and full academic year: [nomination] from April 20th to May 22nd, 2026 ... [application] from April 22nd to May 29th, 2026 ... Second semester ... September 21st to October 24th ... September 21st to October 30th, 2026.",
+      "verificataIl": "2026-12-11"
+    },
+    "notaDisponibilita": {
+      "url": "https://cdn-omnicanal-prod.ufv.es/UFV_FACTSHEET_2026_ENGLISH_97e1a81196.pdf",
+      "citazione": "Courses taught in English ... are only available in certain fields of study. These courses have limited places. Course Catalogue ... Request via email: incoming@ufv.es.",
+      "verificataIl": "2026-12-11"
+    }
+  },
+  "E  ALMERIA01": {
+    "requisitoLingua": {
+      "url": "https://www.ual.es/application/files/8117/5878/6998/E_ALMERIA01_factsheet_English_20250925.pdf",
+      "citazione": "Student Mobility for Studies | Spanish / English | B1.",
+      "verificataIl": "2026-12-11"
+    },
+    "scadenzeOspitante": {
+      "url": "https://www.ual.es/application/files/8117/5878/6998/E_ALMERIA01_factsheet_English_20250925.pdf",
+      "citazione": "Autumn: Nomination ... June 15th; Application ... June 30th. Spring: Nomination ... November 15th; Application ... November 30th.",
+      "verificataIl": "2026-12-11"
+    },
+    "linkCatalogo": {
+      "url": "https://www.ual.es/application/files/8117/5878/6998/E_ALMERIA01_factsheet_English_20250925.pdf",
+      "citazione": "Online course catalogue: https://www.ual.es/en/internationalization/incoming-student/academic-information/asignaturasidiomas?idioma=en_GB",
+      "verificataIl": "2026-12-11"
+    }
+  }
+}
