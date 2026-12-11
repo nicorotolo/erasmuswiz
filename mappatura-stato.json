@@ -1,32 +1,16 @@
 {
   "versione": "2.0",
-  "aggiornato": "2026-12-09",
+  "aggiornato": "2026-12-11",
   "note": "File di stato per la mappatura automatica delle mete Erasmus. Aggiornato da ogni run della GitHub Action. NON modificare manualmente salvo emergenze.",
   "universitaCorrente": "Sapienza Roma",
   "dipartimentoCorrente": "Informatica (Sapienza)",
-  "runCompletati": 371,
+  "runCompletati": 372,
   "config": {
     "maxTentativiLingua": 2,
     "sogliaAvanzamentoDipartimento": 0.85,
     "_nota": "Una meta lingua dopo maxTentativiLingua ricerche infruttuose va in linguaNonTrovabile. Un dipartimento avanza se pendingScadenze e pendingLingua sono vuoti, OPPURE se le restanti pendingLingua sono tutte in linguaNonTrovabile e completate/totale >= sogliaAvanzamentoDipartimento."
   },
   "prossimiBatch": [
-    {
-      "id": "medicina e odontoiatria - area medica (sapienza)-batch-followup-1",
-      "priorita": 6,
-      "dipartimento": "Medicina e Odontoiatria - Area medica (Sapienza)",
-      "descrizione": "Medicina e Odontoiatria - Area medica (Sapienza) - follow-up pending",
-      "tipo": "scadenze+lingua",
-      "mete": [
-        "B  BRUXEL87",
-        "BG PLOVDIV02",
-        "SF OULU11",
-        "F  LISIEUX01",
-        "F  SARCELL01",
-        "D  MARBURG01",
-        "D  BONN01"
-      ]
-    },
     {
       "id": "medicina e odontoiatria - area medica (sapienza)-batch-followup-2",
       "priorita": 6,
@@ -560,6 +544,18 @@
       "mete": [
         "D  KARLSRU01",
         "D  PADERBO01"
+      ]
+    },
+    {
+      "id": "medicina e odontoiatria - area medica (sapienza)-batch-followup-1",
+      "priorita": 6,
+      "dipartimento": "Medicina e Odontoiatria - Area medica (Sapienza)",
+      "descrizione": "Medicina e Odontoiatria - Area medica (Sapienza) - follow-up pending",
+      "tipo": "scadenze+lingua",
+      "mete": [
+        "BG PLOVDIV02",
+        "F  LISIEUX01",
+        "F  SARCELL01"
       ]
     }
   ],
@@ -1148,15 +1144,11 @@
       "fileJs": "js/atenei/sapienza/dati-mete-medicina-odontoiatria.js",
       "stato": "in_corso",
       "totale": 91,
-      "completate": 49,
+      "completate": 51,
       "pendingScadenze": [
-        "B  BRUXEL87",
         "BG PLOVDIV02",
-        "SF OULU11",
         "F  LISIEUX01",
         "F  SARCELL01",
-        "D  MARBURG01",
-        "D  BONN01",
         "LV JURMALA03",
         "PL SZCZECI05",
         "PL POZNAN05",
@@ -1166,8 +1158,6 @@
         "MK SKOPJE01",
         "SI MEDVOD01",
         "SI CELJE08",
-        "E  BARCELO24",
-        "E  LAS-PAL43",
         "E  MADRID28",
         "E  ALMERIA01",
         "E  BILBAO26",
@@ -1175,13 +1165,6 @@
         "HU PECS01"
       ],
       "pendingLingua": [
-        "B  BRUXEL87",
-        "BG PLOVDIV02",
-        "SF OULU11",
-        "F  LISIEUX01",
-        "F  SARCELL01",
-        "D  MARBURG01",
-        "D  BONN01",
         "LV JURMALA03",
         "PL SZCZECI05",
         "PL LUBLIN08",
@@ -1205,13 +1188,11 @@
         "BG SOFIA11": 2,
         "E  CORDOBA01": 2,
         "TR IZMIR02": 2,
-        "B  BRUXEL87": 1,
-        "BG PLOVDIV02": 1,
-        "SF OULU11": 1,
-        "F  LISIEUX01": 1,
-        "F  SARCELL01": 1,
-        "D  MARBURG01": 1,
-        "D  BONN01": 1,
+        "BG PLOVDIV02": 2,
+        "F  LISIEUX01": 2,
+        "F  SARCELL01": 2,
+        "D  MARBURG01": 2,
+        "D  BONN01": 2,
         "LV JURMALA03": 1,
         "PL SZCZECI05": 1,
         "PL LUBLIN08": 1,
@@ -1234,7 +1215,12 @@
       "linguaNonTrovabile": [
         "BG SOFIA11",
         "E  CORDOBA01",
-        "TR IZMIR02"
+        "TR IZMIR02",
+        "BG PLOVDIV02",
+        "F  LISIEUX01",
+        "F  SARCELL01",
+        "D  MARBURG01",
+        "D  BONN01"
       ],
       "ateneo": "Sapienza Roma"
     },
@@ -1351,9 +1337,7 @@
         "F  PARIS012",
         "D  MUNCHEN02",
         "D  MAINZ01",
-        "D  MARBURG01",
         "D  KARLSRU01",
-        "D  BONN01",
         "G  ATHINE02",
         "LT KAUNAS08",
         "N  BODO04",
@@ -1500,9 +1484,7 @@
         "F  MAYOTTE01",
         "F  CLERMON02",
         "D  WUPPERT01",
-        "D  BONN01",
         "D  HALLE01",
-        "D  MARBURG01",
         "D  MAINZ01",
         "D  HILDESH02",
         "IRLDUBLIN02",
@@ -3952,6 +3934,12 @@
       "data": "2026-12-09",
       "mete": 3,
       "note": "Ingegneria informatica e gestionale - DIAG (Sapienza) ingegneria informatica e gestionale - diag (sapienza)-batch-followup-4: merge automatico via applica-batch.mjs (+1 blocchi propagati ad altri dipartimenti)."
+    },
+    {
+      "batch": 372,
+      "data": "2026-12-11",
+      "mete": 7,
+      "note": "Medicina e Odontoiatria - Area medica (Sapienza) medicina e odontoiatria - area medica (sapienza)-batch-followup-1: merge automatico via applica-batch.mjs (+6 blocchi propagati ad altri dipartimenti)."
     }
   ],
   "storicoBatch": [

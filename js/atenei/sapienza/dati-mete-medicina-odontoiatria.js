@@ -24,10 +24,16 @@ var METE = [
     posti: [
       { numero: 1, mesi: 6, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Francese", livello: "B1", condizione: "raccomandato per partecipare alle attività didattiche" }
+      ], fonte: "https://www.vinci.be/en/come-and-study-at-university-college-vinci", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "entro il 15 maggio" },
+        { cosa: "Nomination (primavera)", periodo: "entro il 1 novembre" }
+      ],
     linkSito: "https://www.vinci.be/fr",
+    linkCatalogo: "https://www.vinci.be/en/come-and-study-at-university-college-vinci",
     notePratiche: "Posti dell'accordo: 1. Accordo ERA69347."
   },
   {
@@ -100,7 +106,7 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "http://www.mu-plovdiv.bg",
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA69348."
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA69348. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-osijek",
@@ -141,10 +147,19 @@ var METE = [
     posti: [
       { numero: 2, mesi: 3, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "per gli studi o tirocini di scambio" }
+      ], fonte: "https://oamk.fi/en/how-to-apply-for-exchange/", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno/anno accademico)", periodo: "entro il 15 aprile" },
+        { cosa: "Application (autunno/anno accademico)", periodo: "dal 15 marzo al 30 aprile" },
+        { cosa: "Nomination (primavera)", periodo: "entro il 1 ottobre" },
+        { cosa: "Application (primavera)", periodo: "dal 1 settembre al 15 ottobre" }
+      ],
     linkSito: "https://oamk.fi/",
+    linkCatalogo: "https://oamk.fi/en/study/exchange-student/studies/",
+    notaDisponibilita: "Alloggio: candidatura separata a PSOAS; per gli scambi il dormitorio Routa è riservato a soggiorni di almeno due mesi.",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA69435."
   },
   {
@@ -163,7 +178,7 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://www.ch-lisieux.fr/",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA69395."
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA69395. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-marseil",
@@ -309,7 +324,7 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://www.ifas-ifsi-gonesse.fr/",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA68462."
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA68462. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-paris-2",
@@ -381,9 +396,14 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno/inverno)", periodo: "entro il 10 luglio" },
+        { cosa: "Application (primavera/estate)", periodo: "entro il 10 gennaio" }
+      ],
     linkSito: "https://www.uni-marburg.de/en",
-    notePratiche: "Posti totali dell'accordo: 4 (condivisi tra i livelli). Accordo ERA68433."
+    linkCatalogo: "https://marvin.uni-marburg.de/",
+    notaDisponibilita: "Alloggio: l'ateneo prova a riservare un posto nelle residenze Erasmus+ a chi presenta domanda entro le scadenze.",
+    notePratiche: "Posti totali dell'accordo: 4 (condivisi tra i livelli). Accordo ERA68433. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-tubinge",
@@ -533,9 +553,13 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (semestre invernale)", periodo: "entro il 1 maggio" },
+        { cosa: "Application (semestre estivo)", periodo: "entro il 1 novembre" }
+      ],
     linkSito: "http://www.uni-bonn.de/",
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA69358."
+    linkCatalogo: "https://basis.uni-bonn.de/",
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA69358. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-berlin-2",

@@ -3907,9 +3907,13 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (semestre invernale)", periodo: "entro il 1 maggio" },
+        { cosa: "Application (semestre estivo)", periodo: "entro il 1 novembre" }
+      ],
     linkSito: "http://www.uni-bonn.de/",
-    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA70915."
+    linkCatalogo: "https://basis.uni-bonn.de/",
+    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA70915. || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
     id: "sap-lett-berlin-3",
@@ -4456,9 +4460,14 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno/inverno)", periodo: "entro il 10 luglio" },
+        { cosa: "Application (primavera/estate)", periodo: "entro il 10 gennaio" }
+      ],
     linkSito: "https://www.uni-marburg.de/en",
-    notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA71268."
+    linkCatalogo: "https://marvin.uni-marburg.de/",
+    notaDisponibilita: "Alloggio: l'ateneo prova a riservare un posto nelle residenze Erasmus+ a chi presenta domanda entro le scadenze.",
+    notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA71268. || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
     id: "sap-lett-marburg-2",
@@ -4475,9 +4484,14 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno/inverno)", periodo: "entro il 10 luglio" },
+        { cosa: "Application (primavera/estate)", periodo: "entro il 10 gennaio" }
+      ],
     linkSito: "https://www.uni-marburg.de/en",
-    notePratiche: "Posti totali dell'accordo: 5 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA71269."
+    linkCatalogo: "https://marvin.uni-marburg.de/",
+    notaDisponibilita: "Alloggio: l'ateneo prova a riservare un posto nelle residenze Erasmus+ a chi presenta domanda entro le scadenze.",
+    notePratiche: "Posti totali dell'accordo: 5 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA71269. || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
     id: "sap-lett-leipzig-2",

@@ -932,7 +932,9 @@ var METE = [
       ],
     linkSito: "https://www.uni-marburg.de/en",
 
-    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Disponibile anche per PhD/Specializzandi."
+    linkCatalogo: "https://marvin.uni-marburg.de/",
+    notaDisponibilita: "Alloggio: l'ateneo prova a riservare un posto nelle residenze Erasmus+ a chi presenta domanda entro le scadenze.",
+    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Disponibile anche per PhD/Specializzandi. || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
     id: "sap-ius-athens",

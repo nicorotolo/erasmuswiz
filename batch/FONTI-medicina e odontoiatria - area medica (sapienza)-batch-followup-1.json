@@ -1,0 +1,70 @@
+{
+  "B  BRUXEL87": {
+    "requisitoLingua": {
+      "url": "https://www.vinci.be/en/come-and-study-at-university-college-vinci",
+      "citazione": "Proficiency in French: we recommend that you have a B1 level in French to be able to participate in the different learning activities.",
+      "verificataIl": "2026-12-11"
+    },
+    "scadenzeOspitante": {
+      "url": "https://www.vinci.be/en/come-and-study-at-university-college-vinci",
+      "citazione": "Deadlines for nominations: autumn term by 15 May; spring term by 1 November.",
+      "verificataIl": "2026-12-11"
+    },
+    "linkCatalogo": {
+      "url": "https://www.vinci.be/en/come-and-study-at-university-college-vinci",
+      "citazione": "Programmes worth 20 to 30 credits composed of tailored Erasmus courses and courses taught by Departments are available to Erasmus students.",
+      "verificataIl": "2026-12-11"
+    }
+  },
+  "SF OULU11": {
+    "requisitoLingua": {
+      "url": "https://oamk.fi/en/how-to-apply-for-exchange/",
+      "citazione": "Oamk requires English skills at a minimum B2-level based on the Common European Framework of Reference for Languages (CEFR).",
+      "verificataIl": "2026-12-11"
+    },
+    "scadenzeOspitante": {
+      "url": "https://oamk.fi/en/how-to-apply-for-exchange/",
+      "citazione": "Autumn: nomination 15 April and application 15 March–30 April. Spring: nomination 1 October and application 1 September–15 October.",
+      "verificataIl": "2026-12-11"
+    },
+    "linkCatalogo": {
+      "url": "https://oamk.fi/en/study/exchange-student/studies/",
+      "citazione": "Most of our courses for exchange students are taught in English; programme and course information is provided for exchange students.",
+      "verificataIl": "2026-12-11"
+    },
+    "notaDisponibilita": {
+      "url": "https://oamk.fi/en/study/moving-to-finland/",
+      "citazione": "Exchange students should apply for a furnished apartment at PSOAS Routa dormitory, reserved for those staying in Oulu for at least 2 months.",
+      "verificataIl": "2026-12-11"
+    }
+  },
+  "D  MARBURG01": {
+    "scadenzeOspitante": {
+      "url": "https://www.uni-marburg.de/en/studying/incomings/exchange-programs/erasmus-program-countries/application",
+      "citazione": "Deadline for applications: July 10th (Fall/Winter) and January 10th (Spring/Summer).",
+      "verificataIl": "2026-12-11"
+    },
+    "linkCatalogo": {
+      "url": "https://www.uni-marburg.de/en/studying/incomings/exchange-programs/erasmus-program-countries/application",
+      "citazione": "The course catalogue will be updated in mid-June (for Fall/Winter) and mid-January (for Spring/Summer).",
+      "verificataIl": "2026-12-11"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.uni-marburg.de/en/studying/incomings/exchange-programs/erasmus-program-countries/application",
+      "citazione": "We try to reserve accommodation in our student halls for Erasmus+ applicants who apply within the deadlines.",
+      "verificataIl": "2026-12-11"
+    }
+  },
+  "D  BONN01": {
+    "scadenzeOspitante": {
+      "url": "https://www.soziologie.uni-bonn.de/de/studium/foerder-und-austauschprogramme/erasmus-incomings-1",
+      "citazione": "Application Deadlines: Wintersemester: 01.05; Summersemester: 01.11.",
+      "verificataIl": "2026-12-11"
+    },
+    "linkCatalogo": {
+      "url": "https://www.soziologie.uni-bonn.de/de/studium/foerder-und-austauschprogramme/erasmus-incomings-1",
+      "citazione": "All courses can be found online in the electronic course catalogue.",
+      "verificataIl": "2026-12-11"
+    }
+  }
+}
