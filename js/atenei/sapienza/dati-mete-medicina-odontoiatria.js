@@ -655,7 +655,7 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://www.psk.lu.lv/",
-    notePratiche: "Posti dell'accordo: 1. Accordo ERA69412."
+    notePratiche: "Posti dell'accordo: 1. Accordo ERA69412. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-vilnius",
@@ -700,7 +700,7 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://www.pum.edu.pl/",
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA69429."
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA69429. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-lublin",
@@ -723,7 +723,7 @@ var METE = [
     linkSito: "https://www.akademia-pol.edu.pl/",
     linkCatalogo: "https://vpu.edu.pl/erasmus-incoming-students/",
 
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA69428."
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA69428. || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-poznan",
@@ -737,10 +737,16 @@ var METE = [
     posti: [
       { numero: 2, mesi: 6, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ALL", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "certificato linguistico per studenti Erasmus incoming" }
+      ], fonte: "https://www.ump.edu.pl/en/documents-for-incoming-students", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno/intero anno)", periodo: "entro 30 giugno" },
+        { cosa: "Application (primavera)", periodo: "entro 30 ottobre" }
+      ],
     linkSito: "Https://www.ump.edu.pl",
+    notaDisponibilita: "Alloggio: è possibile fare domanda per il dormitorio nel sistema OLA; non sono disponibili camere singole.",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA71516."
   },
   {
@@ -786,7 +792,9 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://www.egasmoniz.com.pt/",
-    notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). Accordo ERA69421."
+    linkCatalogo: "https://www.egasmoniz.com.pt/page/incoming-students?preview=true",
+    notaDisponibilita: "Alloggio: l'ateneo fornisce informazioni e contatti, ma lo studente deve trovare autonomamente la sistemazione.",
+    notePratiche: "Posti totali dell'accordo: 3 (condivisi tra i livelli). Accordo ERA69421. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-leiria",
@@ -802,10 +810,13 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno/intero anno)", periodo: "entro 31 maggio" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "https://www.ipleiria.pt/",
     linkCatalogo: "https://www.ipleiria.pt/en/study/courses/",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA69418."
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA69418. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-monted-2",
@@ -823,7 +834,9 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://www.egasmoniz.com.pt/",
-    notePratiche: "Posti dell'accordo: 3. Accordo ERA69423."
+    linkCatalogo: "https://www.egasmoniz.com.pt/page/incoming-students?preview=true",
+    notaDisponibilita: "Alloggio: l'ateneo fornisce informazioni e contatti, ma lo studente deve trovare autonomamente la sistemazione.",
+    notePratiche: "Posti dell'accordo: 3. Accordo ERA69423. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-leiria-2",
@@ -839,10 +852,13 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno/intero anno)", periodo: "entro 31 maggio" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "https://www.ipleiria.pt/",
     linkCatalogo: "https://www.ipleiria.pt/en/study/courses/",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA69417."
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA69417. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-leiria-3",
@@ -858,10 +874,13 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno/intero anno)", periodo: "entro 31 maggio" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "https://www.ipleiria.pt/",
     linkCatalogo: "https://www.ipleiria.pt/en/study/courses/",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA69416."
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA69416. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-monted-3",
@@ -879,7 +898,9 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://www.egasmoniz.com.pt/",
-    notePratiche: "Posti dell'accordo: 3. Accordo ERA69422."
+    linkCatalogo: "https://www.egasmoniz.com.pt/page/incoming-students?preview=true",
+    notaDisponibilita: "Alloggio: l'ateneo fornisce informazioni e contatti, ma lo studente deve trovare autonomamente la sistemazione.",
+    notePratiche: "Posti dell'accordo: 3. Accordo ERA69422. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-porto-2",
@@ -921,10 +942,13 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno/intero anno)", periodo: "entro 31 maggio" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "https://www.ipleiria.pt/",
     linkCatalogo: "https://www.ipleiria.pt/en/study/courses/",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA68471."
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA68471. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-monted-4",
@@ -942,7 +966,9 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "https://www.egasmoniz.com.pt/",
-    notePratiche: "Posti dell'accordo: 3. Accordo ERA68474."
+    linkCatalogo: "https://www.egasmoniz.com.pt/page/incoming-students?preview=true",
+    notaDisponibilita: "Alloggio: l'ateneo fornisce informazioni e contatti, ma lo studente deve trovare autonomamente la sistemazione.",
+    notePratiche: "Posti dell'accordo: 3. Accordo ERA68474. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-leiria-5",
@@ -958,10 +984,13 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Application (autunno/intero anno)", periodo: "entro 31 maggio" },
+        { cosa: "Application (primavera)", periodo: "entro 30 novembre" }
+      ],
     linkSito: "https://www.ipleiria.pt/",
     linkCatalogo: "https://www.ipleiria.pt/en/study/courses/",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA69415."
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA69415. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-lisboa",
@@ -1000,9 +1029,16 @@ var METE = [
     posti: [
       { numero: 2, mesi: 2, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ALL", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "requisito standard per exchange a livello undergraduate; alcune scuole richiedono punteggi maggiori" }
+      ], fonte: "https://www.nottingham.ac.uk/studywithus/international-applicants/spend-part-of-your-degree-here/international-and-european-exchange.aspx", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno/intero anno 2027/28)", periodo: "entro 10 maggio 2027" },
+        { cosa: "Application (autunno/intero anno 2027/28)", periodo: "entro 17 maggio 2027" },
+        { cosa: "Nomination (primavera 2027/28)", periodo: "entro 11 ottobre 2027" },
+        { cosa: "Application (primavera 2027/28)", periodo: "entro 18 ottobre 2027" }
+      ],
     linkSito: "https://www.nottingham.ac.uk/",
     linkCatalogo: "https://www.nottingham.ac.uk/studywithus/international-applicants/spend-part-of-your-degree-here/approved-modules-for-visiting-students.aspx",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA69443."
@@ -1019,9 +1055,16 @@ var METE = [
     posti: [
       { numero: 2, mesi: 2, livello: "L", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ALL", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "requisito standard per exchange a livello undergraduate; alcune scuole richiedono punteggi maggiori" }
+      ], fonte: "https://www.nottingham.ac.uk/studywithus/international-applicants/spend-part-of-your-degree-here/international-and-european-exchange.aspx", verificatoIl: "2026-12-11" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno/intero anno 2027/28)", periodo: "entro 10 maggio 2027" },
+        { cosa: "Application (autunno/intero anno 2027/28)", periodo: "entro 17 maggio 2027" },
+        { cosa: "Nomination (primavera 2027/28)", periodo: "entro 11 ottobre 2027" },
+        { cosa: "Application (primavera 2027/28)", periodo: "entro 18 ottobre 2027" }
+      ],
     linkSito: "https://www.nottingham.ac.uk/",
     linkCatalogo: "https://www.nottingham.ac.uk/studywithus/international-applicants/spend-part-of-your-degree-here/approved-modules-for-visiting-students.aspx",
     notePratiche: "Posti dell'accordo: 2. Accordo ERA69444."
@@ -1043,7 +1086,9 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "http://www.ukim.edu.mk/",
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA70498."
+    linkCatalogo: "https://ukim.edu.mk/en/studenti/mobilnosti/uslovi-incoming-outcoming-mobilnosti/",
+    notaDisponibilita: "Alloggio: posti limitati nella residenza universitaria e posto non garantito.",
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA70498. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-skopje-2",
@@ -1061,7 +1106,9 @@ var METE = [
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
     scadenzeOspitante: [],
     linkSito: "http://www.ukim.edu.mk/",
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA71515."
+    linkCatalogo: "https://ukim.edu.mk/en/studenti/mobilnosti/uslovi-incoming-outcoming-mobilnosti/",
+    notaDisponibilita: "Alloggio: posti limitati nella residenza universitaria e posto non garantito.",
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA71515. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-bucures",

@@ -1,0 +1,62 @@
+{
+  "PL POZNAN05": {
+    "requisitoLingua": {
+      "url": "https://www.ump.edu.pl/en/documents-for-incoming-students",
+      "citazione": "collect language certificate (at least B2 level)",
+      "verificataIl": "2026-12-11"
+    },
+    "scadenzeOspitante": {
+      "url": "https://www.ump.edu.pl/en/documents-for-incoming-students",
+      "citazione": "DEADLINE for the WINTER SEMESTER and the WHOLE ACADEMIC YEAR is JUNE 30th, and the SUMMER SEMESTER is OCTOBER 30th.",
+      "verificataIl": "2026-12-11"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.ump.edu.pl/en/documents-for-incoming-students",
+      "citazione": "fill out the dormitory form in the online application system (if you want to apply for the dorm); there is no possibility to choose a specific dormitory; we are not offering single rooms as well",
+      "verificataIl": "2026-12-11"
+    }
+  },
+  "P  MONTE-D02": {
+    "linkCatalogo": {
+      "url": "https://www.egasmoniz.com.pt/page/incoming-students?preview=true",
+      "citazione": "You will also need to complete the Learning Agreement ... indicating the modules you intend to take at Egas Moniz.",
+      "verificataIl": "2026-12-11"
+    },
+    "notaDisponibilita": {
+      "url": "https://www.egasmoniz.com.pt/page/faq-s-erasmus-incoming?preview=true",
+      "citazione": "Egas Moniz School of Health & Science provides useful housing information and contacts, but students are responsible for securing their own accommodation.",
+      "verificataIl": "2026-12-11"
+    }
+  },
+  "P  LEIRIA01": {
+    "scadenzeOspitante": {
+      "url": "https://www.ipleiria.pt/en/international/studying-in-portugal/exchange-students/",
+      "citazione": "1st Semester and one academic year: until May 31st ... 2nd Semester: until November 30th.",
+      "verificataIl": "2026-12-11"
+    }
+  },
+  "UK NOTTING01": {
+    "requisitoLingua": {
+      "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/spend-part-of-your-degree-here/international-and-european-exchange.aspx",
+      "citazione": "Additional qualifications, equivalent to the Common European Framework of Reference for Languages (CEFR) B2, for the National Qualifications Framework (NQF) Level 6 (undergraduate) study and above, are also accepted.",
+      "verificataIl": "2026-12-11"
+    },
+    "scadenzeOspitante": {
+      "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/spend-part-of-your-degree-here/international-and-european-exchange.aspx",
+      "citazione": "Autumn semester and full academic year: nomination deadline Monday 10 May 2027; application deadline Monday 17 May 2027. Spring semester: nomination deadline Monday 11 October 2027; application deadline Monday 18 October 2027.",
+      "verificataIl": "2026-12-11"
+    }
+  },
+  "MK SKOPJE01": {
+    "linkCatalogo": {
+      "url": "https://ukim.edu.mk/en/studenti/mobilnosti/uslovi-incoming-outcoming-mobilnosti/",
+      "citazione": "Erasmus+ Incoming Student Mobility includes a document titled Study Programmes in the English Language.",
+      "verificataIl": "2026-12-11"
+    },
+    "notaDisponibilita": {
+      "url": "https://ukim.edu.mk/en/studenti/mobilnosti/uslovi-incoming-outcoming-mobilnosti/",
+      "citazione": "There is a limited number of beds on the University premises for exchange students ... The University does not guarantee a place in the University Residence Hall.",
+      "verificataIl": "2026-12-11"
+    }
+  }
+}

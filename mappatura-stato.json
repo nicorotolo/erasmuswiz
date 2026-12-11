@@ -4,30 +4,13 @@
   "note": "File di stato per la mappatura automatica delle mete Erasmus. Aggiornato da ogni run della GitHub Action. NON modificare manualmente salvo emergenze.",
   "universitaCorrente": "Sapienza Roma",
   "dipartimentoCorrente": "Informatica (Sapienza)",
-  "runCompletati": 372,
+  "runCompletati": 373,
   "config": {
     "maxTentativiLingua": 2,
     "sogliaAvanzamentoDipartimento": 0.85,
     "_nota": "Una meta lingua dopo maxTentativiLingua ricerche infruttuose va in linguaNonTrovabile. Un dipartimento avanza se pendingScadenze e pendingLingua sono vuoti, OPPURE se le restanti pendingLingua sono tutte in linguaNonTrovabile e completate/totale >= sogliaAvanzamentoDipartimento."
   },
   "prossimiBatch": [
-    {
-      "id": "medicina e odontoiatria - area medica (sapienza)-batch-followup-2",
-      "priorita": 6,
-      "dipartimento": "Medicina e Odontoiatria - Area medica (Sapienza)",
-      "descrizione": "Medicina e Odontoiatria - Area medica (Sapienza) - follow-up pending",
-      "tipo": "scadenze+lingua",
-      "mete": [
-        "LV JURMALA03",
-        "PL SZCZECI05",
-        "PL LUBLIN08",
-        "PL POZNAN05",
-        "P  MONTE-D02",
-        "P  LEIRIA01",
-        "UK NOTTING01",
-        "MK SKOPJE01"
-      ]
-    },
     {
       "id": "medicina e odontoiatria - area medica (sapienza)-batch-followup-3",
       "priorita": 6,
@@ -556,6 +539,19 @@
         "BG PLOVDIV02",
         "F  LISIEUX01",
         "F  SARCELL01"
+      ]
+    },
+    {
+      "id": "medicina e odontoiatria - area medica (sapienza)-batch-followup-2",
+      "priorita": 6,
+      "dipartimento": "Medicina e Odontoiatria - Area medica (Sapienza)",
+      "descrizione": "Medicina e Odontoiatria - Area medica (Sapienza) - follow-up pending",
+      "tipo": "scadenze+lingua",
+      "mete": [
+        "LV JURMALA03",
+        "PL SZCZECI05",
+        "P  MONTE-D02",
+        "MK SKOPJE01"
       ]
     }
   ],
@@ -1144,17 +1140,14 @@
       "fileJs": "js/atenei/sapienza/dati-mete-medicina-odontoiatria.js",
       "stato": "in_corso",
       "totale": 91,
-      "completate": 51,
+      "completate": 54,
       "pendingScadenze": [
         "BG PLOVDIV02",
         "F  LISIEUX01",
         "F  SARCELL01",
         "LV JURMALA03",
         "PL SZCZECI05",
-        "PL POZNAN05",
         "P  MONTE-D02",
-        "P  LEIRIA01",
-        "UK NOTTING01",
         "MK SKOPJE01",
         "SI MEDVOD01",
         "SI CELJE08",
@@ -1165,14 +1158,6 @@
         "HU PECS01"
       ],
       "pendingLingua": [
-        "LV JURMALA03",
-        "PL SZCZECI05",
-        "PL LUBLIN08",
-        "PL POZNAN05",
-        "P  MONTE-D02",
-        "P  LEIRIA01",
-        "UK NOTTING01",
-        "MK SKOPJE01",
         "SI MEDVOD01",
         "SI CELJE08",
         "E  BARCELO24",
@@ -1193,14 +1178,12 @@
         "F  SARCELL01": 2,
         "D  MARBURG01": 2,
         "D  BONN01": 2,
-        "LV JURMALA03": 1,
-        "PL SZCZECI05": 1,
-        "PL LUBLIN08": 1,
-        "PL POZNAN05": 1,
-        "P  MONTE-D02": 1,
-        "P  LEIRIA01": 1,
-        "UK NOTTING01": 1,
-        "MK SKOPJE01": 1,
+        "LV JURMALA03": 2,
+        "PL SZCZECI05": 2,
+        "PL LUBLIN08": 2,
+        "P  MONTE-D02": 2,
+        "P  LEIRIA01": 2,
+        "MK SKOPJE01": 2,
         "SI MEDVOD01": 1,
         "SI CELJE08": 1,
         "E  BARCELO24": 1,
@@ -1220,7 +1203,13 @@
         "F  LISIEUX01",
         "F  SARCELL01",
         "D  MARBURG01",
-        "D  BONN01"
+        "D  BONN01",
+        "LV JURMALA03",
+        "PL SZCZECI05",
+        "PL LUBLIN08",
+        "P  MONTE-D02",
+        "P  LEIRIA01",
+        "MK SKOPJE01"
       ],
       "ateneo": "Sapienza Roma"
     },
@@ -3940,6 +3929,12 @@
       "data": "2026-12-11",
       "mete": 7,
       "note": "Medicina e Odontoiatria - Area medica (Sapienza) medicina e odontoiatria - area medica (sapienza)-batch-followup-1: merge automatico via applica-batch.mjs (+6 blocchi propagati ad altri dipartimenti)."
+    },
+    {
+      "batch": 373,
+      "data": "2026-12-11",
+      "mete": 8,
+      "note": "Medicina e Odontoiatria - Area medica (Sapienza) medicina e odontoiatria - area medica (sapienza)-batch-followup-2: merge automatico via applica-batch.mjs."
     }
   ],
   "storicoBatch": [
