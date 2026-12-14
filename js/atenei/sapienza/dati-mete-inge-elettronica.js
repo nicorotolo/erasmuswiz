@@ -635,7 +635,8 @@ var METE = [
 
     nonTrovabile: { requisitoLingua: { origine: "pipeline V1", nota: "cercato senza esito, fonte e data non registrate" } },
 
-    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68131. || Lingua: CEFR non trovato dopo ricerca approfondita"
+    notaDisponibilita: "La mobilità dipende dagli accordi interistituzionali e dalla disponibilità del corso di laurea scelto.",
+    notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA68131. || Lingua: CEFR non trovato dopo ricerca approfondita || Lingua: CEFR non pubblicato ufficialmente"
   },
   {
     id: "sap-diet-ankara",

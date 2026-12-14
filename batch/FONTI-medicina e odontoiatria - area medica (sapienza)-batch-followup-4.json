@@ -1,0 +1,48 @@
+{
+  "CH LUGANO02": {
+    "notaDisponibilita": {
+      "url": "https://www.cdc.supsi.ch/en/web/exchange/application",
+      "citazione": "Students enrolled at partner institutions may study at a SUPSI department in accordance with their study plan and the availability of chosen degree courses, within existing inter-institutional agreements.",
+      "verificataIl": "2026-12-14"
+    }
+  },
+  "TR ANKARA02": {
+    "scadenzeOspitante": {
+      "url": "https://erasmus.gazi.edu.tr/view/page/103344/for-incoming-students",
+      "citazione": "Nomination deadlines: Fall Semester: May 1st – June 20th; Spring Semester: October 1st – November 20th. All documents should be sent before the relevant deadlines.",
+      "verificataIl": "2026-12-14"
+    },
+    "linkCatalogo": {
+      "url": "https://erasmus.gazi.edu.tr/view/page/103344/for-incoming-students",
+      "citazione": "Please find below the link to the course catalogues: https://obs.gazi.edu.tr/oibs/bologna/index.aspx?lang=en#",
+      "verificataIl": "2026-12-14"
+    },
+    "notaDisponibilita": {
+      "url": "https://erasmus.gazi.edu.tr/view/page/103344/for-incoming-students",
+      "citazione": "Gazi University does not provide dormitory facilities for incoming Erasmus+ students. Students are advised to search for private dormitories or shared apartments.",
+      "verificataIl": "2026-12-14"
+    }
+  },
+  "HU PECS01": {
+    "requisitoLingua": {
+      "url": "https://international.pte.hu/sites/international.pte.hu/files/doc/Language%20Proficiency%20Requirements.pdf",
+      "citazione": "Language Proficiency Requirements 2026/27: accepted English language exams include Aptis ESOL Overall B2, Cambridge B2 First and multiple B2 equivalents; Medical School applicants are assessed online and/or by interview.",
+      "verificataIl": "2026-12-14"
+    },
+    "scadenzeOspitante": {
+      "url": "https://international.pte.hu/mobility-programs/erasmus/erasmus-application-and-dates",
+      "citazione": "Spring 2026/2027: nominations October 1-November 1 and applications October 15-November 15. Fall: nominations April 1-May 1, applications April 15-May 30, 2027.",
+      "verificataIl": "2026-12-14"
+    },
+    "linkCatalogo": {
+      "url": "https://international.pte.hu/mobility-programs/erasmus/study-guide",
+      "citazione": "The Erasmus+ Study Guide lists the available course guides by faculty, including Medical School.",
+      "verificataIl": "2026-12-14"
+    },
+    "notaDisponibilita": {
+      "url": "https://international.pte.hu/mobility-programs/erasmus/erasmus-application-and-dates",
+      "citazione": "Dormitory accommodation is strictly reserved for non-EEA citizens who require a visa; all other students are responsible for securing private accommodation independently.",
+      "verificataIl": "2026-12-14"
+    }
+  }
+}

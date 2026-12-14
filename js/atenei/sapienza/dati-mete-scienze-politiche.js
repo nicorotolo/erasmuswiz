@@ -641,12 +641,21 @@ var METE = [
       { numero: 1, mesi: 5, livello: "L", note: "" },
       { numero: 1, mesi: 5, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" }
+      ], fonte: "https://international.pte.hu/sites/international.pte.hu/files/doc/Language%20Proficiency%20Requirements.pdf", verificatoIl: "2026-12-14" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "1 aprile - 1 maggio 2027" },
+        { cosa: "Application (autunno)", periodo: "15 aprile - 30 maggio 2027" },
+        { cosa: "Nomination (primavera)", periodo: "1 ottobre - 1 novembre 2026" },
+        { cosa: "Application (primavera)", periodo: "15 ottobre - 15 novembre 2026" }
+      ],
     linkSito: "https://www.pte.hu",
     nonTrovabile: { requisitoLingua: { origine: "pipeline V1", nota: "cercato senza esito, fonte e data non registrate" } },
 
+    linkCatalogo: "https://international.pte.hu/mobility-programs/erasmus/study-guide",
+    notaDisponibilita: "Dal 2023/24 il dormitorio è riservato agli studenti non EEA che necessitano di visto; gli altri devono trovare autonomamente un alloggio privato.",
     notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). L'accordo include anche posti Phd/Specializzandi (non gestiti dal sito). Accordo ERA70115. || Lingua: CEFR non trovato dopo ricerca approfondita"
   }
 ];

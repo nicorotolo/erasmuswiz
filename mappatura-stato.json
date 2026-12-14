@@ -1,28 +1,16 @@
 {
   "versione": "2.0",
-  "aggiornato": "2026-12-11",
+  "aggiornato": "2026-12-14",
   "note": "File di stato per la mappatura automatica delle mete Erasmus. Aggiornato da ogni run della GitHub Action. NON modificare manualmente salvo emergenze.",
   "universitaCorrente": "Sapienza Roma",
   "dipartimentoCorrente": "Informatica (Sapienza)",
-  "runCompletati": 374,
+  "runCompletati": 375,
   "config": {
     "maxTentativiLingua": 2,
     "sogliaAvanzamentoDipartimento": 0.85,
     "_nota": "Una meta lingua dopo maxTentativiLingua ricerche infruttuose va in linguaNonTrovabile. Un dipartimento avanza se pendingScadenze e pendingLingua sono vuoti, OPPURE se le restanti pendingLingua sono tutte in linguaNonTrovabile e completate/totale >= sogliaAvanzamentoDipartimento."
   },
   "prossimiBatch": [
-    {
-      "id": "medicina e odontoiatria - area medica (sapienza)-batch-followup-4",
-      "priorita": 6,
-      "dipartimento": "Medicina e Odontoiatria - Area medica (Sapienza)",
-      "descrizione": "Medicina e Odontoiatria - Area medica (Sapienza) - follow-up pending",
-      "tipo": "scadenze+lingua",
-      "mete": [
-        "CH LUGANO02",
-        "TR ANKARA02",
-        "HU PECS01"
-      ]
-    },
     {
       "id": "ingegneria civile e industriale (sapienza)-batch-followup-1",
       "priorita": 6,
@@ -939,15 +927,10 @@
       "fileJs": "js/atenei/sapienza/dati-mete-scienze-politiche.js",
       "stato": "in_corso",
       "totale": 24,
-      "completate": 14,
+      "completate": 17,
       "pendingScadenze": [
-        "F  MARSEIL55",
-        "F  NANTES01",
-        "D  FRANKFU08",
         "PL WARSZAW68",
-        "PL KRAKOW05",
-        "HU GYOR01",
-        "HU PECS01"
+        "HU GYOR01"
       ],
       "pendingLingua": [],
       "tentativiLingua": {
@@ -978,11 +961,10 @@
       "fileJs": "js/atenei/sapienza/dati-mete-inge-elettronica.js",
       "stato": "in_corso",
       "totale": 26,
-      "completate": 20,
+      "completate": 21,
       "pendingScadenze": [
         "F  LILLE91",
         "G  PIREAS01",
-        "PL CZESTOC01",
         "TR ISTANBU63"
       ],
       "pendingLingua": [],
@@ -1136,7 +1118,7 @@
       "fileJs": "js/atenei/sapienza/dati-mete-medicina-odontoiatria.js",
       "stato": "in_corso",
       "totale": 91,
-      "completate": 61,
+      "completate": 62,
       "pendingScadenze": [
         "BG PLOVDIV02",
         "F  LISIEUX01",
@@ -1147,15 +1129,9 @@
         "MK SKOPJE01",
         "SI MEDVOD01",
         "SI CELJE08",
-        "E  BILBAO26",
-        "TR ANKARA02",
-        "HU PECS01"
+        "E  BILBAO26"
       ],
-      "pendingLingua": [
-        "CH LUGANO02",
-        "TR ANKARA02",
-        "HU PECS01"
-      ],
+      "pendingLingua": [],
       "tentativiLingua": {
         "BG SOFIA11": 2,
         "E  CORDOBA01": 2,
@@ -1174,9 +1150,8 @@
         "SI MEDVOD01": 2,
         "SI CELJE08": 2,
         "E  BILBAO26": 2,
-        "CH LUGANO02": 1,
-        "TR ANKARA02": 1,
-        "HU PECS01": 1
+        "CH LUGANO02": 2,
+        "TR ANKARA02": 2
       },
       "linguaNonTrovabile": [
         "BG SOFIA11",
@@ -1195,7 +1170,9 @@
         "MK SKOPJE01",
         "SI MEDVOD01",
         "SI CELJE08",
-        "E  BILBAO26"
+        "E  BILBAO26",
+        "CH LUGANO02",
+        "TR ANKARA02"
       ],
       "ateneo": "Sapienza Roma"
     },
@@ -3923,6 +3900,12 @@
       "data": "2026-12-11",
       "mete": 7,
       "note": "Medicina e Odontoiatria - Area medica (Sapienza) medicina e odontoiatria - area medica (sapienza)-batch-followup-3: merge automatico via applica-batch.mjs (+3 blocchi propagati ad altri dipartimenti)."
+    },
+    {
+      "batch": 375,
+      "data": "2026-12-14",
+      "mete": 3,
+      "note": "Medicina e Odontoiatria - Area medica (Sapienza) medicina e odontoiatria - area medica (sapienza)-batch-followup-4: merge automatico via applica-batch.mjs (+4 blocchi propagati ad altri dipartimenti)."
     }
   ],
   "storicoBatch": [

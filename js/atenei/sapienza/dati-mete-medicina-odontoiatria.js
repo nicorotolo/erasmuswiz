@@ -2076,7 +2076,8 @@ var METE = [
     linkSito: "http://www.supsi.ch/international/",
     linkCatalogo: "https://exchange.supsi.ch/en/incoming-students",
 
-    notePratiche: "Posti dell'accordo: 1. Accordo ERA69351."
+    notaDisponibilita: "La mobilità dipende dagli accordi interistituzionali e dalla disponibilità del corso di laurea scelto.",
+    notePratiche: "Posti dell'accordo: 1. Accordo ERA69351. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-lugano-2",
@@ -2127,7 +2128,8 @@ var METE = [
     linkSito: "http://www.supsi.ch/international/",
     linkCatalogo: "https://exchange.supsi.ch/en/incoming-students",
 
-    notePratiche: "Posti dell'accordo: 1. Accordo ERA69352."
+    notaDisponibilita: "La mobilità dipende dagli accordi interistituzionali e dalla disponibilità del corso di laurea scelto.",
+    notePratiche: "Posti dell'accordo: 1. Accordo ERA69352. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-lugano-4",
@@ -2152,7 +2154,8 @@ var METE = [
     linkSito: "http://www.supsi.ch/international/",
     linkCatalogo: "https://exchange.supsi.ch/en/incoming-students",
 
-    notePratiche: "Posti dell'accordo: 2. Accordo ERA69353."
+    notaDisponibilita: "La mobilità dipende dagli accordi interistituzionali e dalla disponibilità del corso di laurea scelto.",
+    notePratiche: "Posti dell'accordo: 2. Accordo ERA69353. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-ankara",
@@ -2169,9 +2172,16 @@ var METE = [
     ],
     requisitoLingua: [],
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "1 maggio - 20 giugno" },
+        { cosa: "Application (autunno)", periodo: "entro 20 giugno" },
+        { cosa: "Nomination (primavera)", periodo: "1 ottobre - 20 novembre" },
+        { cosa: "Application (primavera)", periodo: "entro 20 novembre" }
+      ],
     linkSito: "http://www.gazi.edu.tr",
-    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA69439."
+    linkCatalogo: "https://obs.gazi.edu.tr/oibs/bologna/index.aspx?lang=en#",
+    notaDisponibilita: "Gazi University non fornisce posti in dormitorio agli studenti Erasmus incoming; occorre cercare alloggio privato.",
+    notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Accordo ERA69439. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
     id: "sap-med-izmir",
@@ -2213,10 +2223,19 @@ var METE = [
       { numero: 1, mesi: 5, livello: "L", note: "" },
       { numero: 1, mesi: 5, livello: "LM", note: "" }
     ],
-    requisitoLingua: [],
+    requisitoLingua: { op: "ANY", figli: [
+        { lingua: "Inglese", livello: "B2", condizione: "per corsi in inglese" }
+      ], fonte: "https://international.pte.hu/sites/international.pte.hu/files/doc/Language%20Proficiency%20Requirements.pdf", verificatoIl: "2026-12-14" },
     prerequisiti: "Da verificare sulla scheda ufficiale della destinazione.",
-    scadenzeOspitante: [],
+    scadenzeOspitante: [
+        { cosa: "Nomination (autunno)", periodo: "1 aprile - 1 maggio 2027" },
+        { cosa: "Application (autunno)", periodo: "15 aprile - 30 maggio 2027" },
+        { cosa: "Nomination (primavera)", periodo: "1 ottobre - 1 novembre 2026" },
+        { cosa: "Application (primavera)", periodo: "15 ottobre - 15 novembre 2026" }
+      ],
     linkSito: "https://www.pte.hu",
+    linkCatalogo: "https://international.pte.hu/mobility-programs/erasmus/study-guide",
+    notaDisponibilita: "Dal 2023/24 il dormitorio è riservato agli studenti non EEA che necessitano di visto; gli altri devono trovare autonomamente un alloggio privato.",
     notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Accordo ERA69408."
   }
 ];

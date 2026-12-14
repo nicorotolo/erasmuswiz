@@ -2828,6 +2828,8 @@ var METE = [
 
     nonTrovabile: { requisitoLingua: { origine: "pipeline V1", nota: "cercato senza esito, fonte e data non registrate" } },
 
+    linkCatalogo: "https://obs.gazi.edu.tr/oibs/bologna/index.aspx?lang=en#",
+    notaDisponibilita: "Gazi University non fornisce posti in dormitorio agli studenti Erasmus incoming; occorre cercare alloggio privato.",
     notePratiche: "Posti totali dell'accordo: 1 (condivisi tra i livelli). Disponibile anche per PhD/Specializzandi. || Lingua: CEFR non pubblicato ufficialmente || Lingua: CEFR non trovato dopo ricerca approfondita"
   },
   {
@@ -3000,6 +3002,8 @@ var METE = [
       ],
     linkSito: "https://www.pte.hu",
 
+    linkCatalogo: "https://international.pte.hu/mobility-programs/erasmus/study-guide",
+    notaDisponibilita: "Dal 2023/24 il dormitorio è riservato agli studenti non EEA che necessitano di visto; gli altri devono trovare autonomamente un alloggio privato.",
     notePratiche: "Posti totali dell'accordo: 2 (condivisi tra i livelli). Disponibile anche per PhD/Specializzandi."
   },
   {
